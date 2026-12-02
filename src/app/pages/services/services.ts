@@ -16,7 +16,7 @@ export class Services implements OnInit {
   readonly sections = SERVICES;
 
   ngOnInit(): void {
-    this.title.setTitle('Services | CliqOrbit');
+    this.title.setTitle('Services | AdexOrbit');
     this.meta.updateTag({
       name: 'description',
       content: 'From programmatic advertising to brand strategy, we engineer every service for measurable performance and lasting growth.'

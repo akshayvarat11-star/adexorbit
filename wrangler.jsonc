@@ -6,7 +6,7 @@
     "enabled": true
   },
   "assets": {
-    "directory": "dist/cliqorbit/browser",
+    "directory": "dist/adexorbit/browser",
     "not_found_handling": "single-page-application"
   }
 }

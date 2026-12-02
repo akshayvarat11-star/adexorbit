@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "cliqorbit": {
+    "adexorbit": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -61,10 +61,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "cliqorbit:build:production"
+              "buildTarget": "adexorbit:build:production"
             },
             "development": {
-              "buildTarget": "cliqorbit:build:development"
+              "buildTarget": "adexorbit:build:development"
             }
           },
           "defaultConfiguration": "development"

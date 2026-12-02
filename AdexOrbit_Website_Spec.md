@@ -1,6 +1,6 @@
-# CliqOrbit Website: Angular Build Specification
+# AdexOrbit Website: Angular Build Specification
 
-**Instruction to the coding agent:** Recreate the CliqOrbit marketing website inside the existing Angular project so that it matches the design, layout, and copy below **exactly**. Use the text verbatim (including the stat numbers, headings, and button labels). Do not invent extra sections, and do not rewrite or "improve" the copy.
+**Instruction to the coding agent:** Recreate the AdexOrbit marketing website inside the existing Angular project so that it matches the design, layout, and copy below **exactly**. Use the text verbatim (including the stat numbers, headings, and button labels). Do not invent extra sections, and do not rewrite or "improve" the copy.
 
 ---
 
@@ -66,7 +66,7 @@ src/app/
 ### Global styling rules
 - Page background: solid `--bg-page`. Hero sections (Home, Services, About, Contact) have a **faint grid-line overlay** (1px lines, ~75px squares, very low-opacity blue) and a soft radial navy glow at the top center.
 - Headings: Space Grotesk, bold (700), white, tight line-height (~1.1).
-- Section eyebrow label: uppercase, letter-spacing ~0.08em, `--primary`, 14px, semibold (e.g., "WHAT WE DO", "WHY CLIQORBIT").
+- Section eyebrow label: uppercase, letter-spacing ~0.08em, `--primary`, 14px, semibold (e.g., "WHAT WE DO", "WHY ADEXORBIT").
 - Pill badge: rounded pill, 1px `--primary` border at ~40% opacity, `--primary-soft` background, a small filled blue dot on the left, blue semibold 14px text.
 - Card: `--bg-card`, 1px `--border`, radius 20px, padding ~40px. A faint blue radial glow can sit in the top-right corner of the large cards.
 - Icon box: 60×60 rounded square (radius ~14px), `--primary-soft` background, 1px blue-tinted border, blue outline icon centered.
@@ -81,7 +81,7 @@ src/app/
 
 ### 3.1 Header / Navbar (sticky, on every page)
 - Height ~100px, background `--bg-page` (slightly translucent with blur on scroll), 1px bottom border `--border`.
-- **Left:** logo = a white circular **orbit ring** icon (an open circle outline with a small solid dot at the top-right of the ring, 60px) followed by the wordmark **"CliqOrbit"** in Space Grotesk bold white (~40px). Clicking it goes to `/`. Build the ring as an inline SVG.
+- **Left:** logo = a white circular **orbit ring** icon (an open circle outline with a small solid dot at the top-right of the ring, 60px) followed by the wordmark **"AdexOrbit"** in Space Grotesk bold white (~40px). Clicking it goes to `/`. Build the ring as an inline SVG.
 - **Center:** nav links: `Home`, `Services`, `About`, `Case Studies`, `Contact`. Inter medium 18px, color `--text-muted` (light grey-white); the **active route is blue (`--primary`)**.
 - **Right:** primary button **"Get Started"** (links to `/contact`).
 - Mobile: hamburger toggling a full-width dropdown with the same links plus the button.
@@ -90,10 +90,10 @@ src/app/
 Three-column layout, background `--bg-page`, top border:
 - **Col 1 (wide):** logo (smaller, ~36px ring + wordmark); paragraph: *"Powering the future of digital advertising with AI-driven programmatic solutions, precision marketing, and cutting-edge technology for businesses worldwide."*; beneath it two square 44px icon buttons (rounded 10px, 1px border): **LinkedIn ("in")** and **X (Twitter)**.
 - **Col 2, heading "SERVICES"** (uppercase, white, bold 16px, letter-spaced) with muted links: Programmatic Advertising · Email Marketing · Web Design & Development · Branding & Strategy · AI-Powered Marketing.
-- **Col 3, heading "COMPANY"** with links: About Us · Case Studies · Contact · Privacy Policy · Terms of Service. Below it, heading **"CONTACT"** with `support@cliqorbit.com` and `cliqorbit.com`.
-- **Bottom bar** (1px top border): left *"© 2026 CliqOrbit. All rights reserved."*; right *"Powering Digital Growth Worldwide"* (both small, muted).
+- **Col 3, heading "COMPANY"** with links: About Us · Case Studies · Contact · Privacy Policy · Terms of Service. Below it, heading **"CONTACT"** with `support@adexorbit.com` and `adexorbit.com`.
+- **Bottom bar** (1px top border): left *"© 2026 AdexOrbit. All rights reserved."*; right *"Powering Digital Growth Worldwide"* (both small, muted).
 
-### 3.3 Reusable "Orbit graphic" (used on Home hero and the Home "Why CliqOrbit" section)
+### 3.3 Reusable "Orbit graphic" (used on Home hero and the Home "Why AdexOrbit" section)
 A decorative SVG of concentric circles around a glowing center:
 - Center: solid blue dot with a soft glow (~28px).
 - Three concentric thin blue rings (radii roughly 95 / 165 / 235px in the hero), with 1px strokes at ~40-60% blue opacity; the innermost ring is slightly brighter.
@@ -110,7 +110,7 @@ Big number (Space Grotesk, ~44px) with a small label underneath. Two variants: (
 ### 4.1 Hero (two columns: text left, orbit graphic right; grid-line background)
 - Pill badge: **"AI-Powered Marketing Platform"**
 - H1 (≈72px, 3 lines): **"Powering the Future of Digital Advertising"** (wraps as "Powering the Future / of Digital / Advertising")
-- Paragraph (muted, ~22px, max-width ~720px): *"CliqOrbit delivers AI-powered programmatic advertising, precision marketing, and cutting-edge digital solutions that drive measurable growth for businesses worldwide."*
+- Paragraph (muted, ~22px, max-width ~720px): *"AdexOrbit delivers AI-powered programmatic advertising, precision marketing, and cutting-edge digital solutions that drive measurable growth for businesses worldwide."*
 - Buttons: primary **"Get Started →"** (to `/contact`) and ghost **"Our Services"** (to `/services`).
 - A thin horizontal divider line (~720px wide, `--border`), then a **stats row** of 4 items (white numbers):
   - **500+** Clients Served
@@ -132,9 +132,9 @@ Full-width band with `--bg-section-alt`, top and bottom borders. Single row, cen
   4. **Branding & Strategy** (wide), icon: globe. Text: *"Cohesive brand identities and go-to-market strategies that position you ahead of the competition."* Tag: **"Full-spectrum brand systems"**
 - Cards have a hover effect (slight lift, brighter border).
 
-### 4.4 "Why CliqOrbit" (two columns: list left, graphic right)
-- Eyebrow: **"WHY CLIQORBIT"**
-- H2: **"Why CliqOrbit"**
+### 4.4 "Why AdexOrbit" (two columns: list left, graphic right)
+- Eyebrow: **"WHY ADEXORBIT"**
+- H2: **"Why AdexOrbit"**
 - Paragraph: *"We combine deep industry expertise with proprietary AI technology to deliver results that matter."*
 - Four feature rows (small icon box on the left, bold title + muted description):
   1. (zap) **AI-Powered Optimization**: *"Machine learning algorithms continuously optimize your campaigns for maximum ROI."*
@@ -144,7 +144,7 @@ Full-width band with `--bg-section-alt`, top and bottom borders. Single row, cen
 - Right: the orbit graphic (slightly smaller than the hero) with **two floating stat chips** (small rounded cards, `--bg-card`, border): top-right **"10B+ / Ad Impressions"** and bottom-left **"98% / Retention Rate"** (blue number, muted label).
 
 ### 4.5 Final CTA band (`--bg-section-alt`, top/bottom border; two columns)
-- Left: H2 **"Ready to Accelerate Your Digital Growth?"** (~56px); paragraph *"Join 500+ businesses already growing with CliqOrbit's AI-powered marketing platform."*; buttons: primary **"Start Your Journey →"** (`/contact`) and ghost **"View Case Studies"** (`/portfolio`).
+- Left: H2 **"Ready to Accelerate Your Digital Growth?"** (~56px); paragraph *"Join 500+ businesses already growing with AdexOrbit's AI-powered marketing platform."*; buttons: primary **"Start Your Journey →"** (`/contact`) and ghost **"View Case Studies"** (`/portfolio`).
 - Right: **2×2 grid of stat cards** (blue ~44px numbers, muted labels): **500+** Clients Served · **10B+** Ad Impressions · **15+** Countries · **98%** Client Retention.
 - Then the Footer.
 
@@ -170,18 +170,18 @@ Each is an alternating two-column block with an anchor id (`#programmatic`, `#em
 ## 6. ABOUT page (`/about`)
 
 ### 6.1 Hero (centered, grid background)
-- Pill badge: **"About CliqOrbit"**
+- Pill badge: **"About AdexOrbit"**
 - H1 (~72px, centered, 2 lines): **"We're the Team Behind the Numbers"** (use the curly apostrophe ’)
-- Paragraph (centered, max-width ~800px): *"CliqOrbit was built by marketers and engineers who believed digital advertising could be smarter, faster, and more transparent. That belief still drives everything we do."*
+- Paragraph (centered, max-width ~800px): *"AdexOrbit was built by marketers and engineers who believed digital advertising could be smarter, faster, and more transparent. That belief still drives everything we do."*
 
 ### 6.2 Stats band (full width, `--bg-section-alt`, 4 equal columns separated by 1px vertical borders; blue ~48px numbers, white small labels)
 **2018** Year Founded · **500+** Clients Worldwide · **80+** Team Members · **15+** Countries
 
 ### 6.3 "Our Story" (two columns)
 - Left: H2 **"Our Story"** + three paragraphs (muted, ~20px, line-height 1.6):
-  1. *"CliqOrbit was founded with a single conviction: that most businesses were leaving enormous value on the table because their digital marketing was reactive, fragmented, and opaque. We set out to change that."*
+  1. *"AdexOrbit was founded with a single conviction: that most businesses were leaving enormous value on the table because their digital marketing was reactive, fragmented, and opaque. We set out to change that."*
   2. *"Starting with a small team of programmatic specialists and data scientists, we built our own AI-driven bidding infrastructure from the ground up — one that could make smarter decisions in milliseconds and explain every one of them."*
-  3. *"Today, CliqOrbit operates across 15+ countries, has delivered over 10 billion ad impressions, and works with 500+ clients ranging from ambitious startups to global enterprises. The mission hasn't changed: make every marketing dollar work harder."*
+  3. *"Today, AdexOrbit operates across 15+ countries, has delivered over 10 billion ad impressions, and works with 500+ clients ranging from ambitious startups to global enterprises. The mission hasn't changed: make every marketing dollar work harder."*
 - Right: one large info card with 3 rows (icon box + small muted label + bold white value):
   - (calendar) **Founded** → **2018**
   - (users) **Team Size** → **80+ people**
@@ -202,8 +202,8 @@ Each is an alternating two-column block with an anchor id (`#programmatic`, `#em
 
 ### 6.6 "Leadership Team" (H2 centered + muted subtitle: *"Experienced operators who have built and scaled digital marketing programmes across industries and continents."*)
 Four equal cards, each with a 80px circular avatar (blue-tinted fill, 1px blue border, blue initials), name (bold white), role (blue), and bio (muted, small, centered):
-1. **AM** · **Arjun Mehta** · Chief Executive Officer: *"15 years in programmatic and performance marketing. Previously led growth at two adtech unicorns before founding CliqOrbit."*
-2. **PN** · **Priya Nair** · Chief Technology Officer: *"Former ML engineer at a leading DSP. Architected CliqOrbit's real-time bidding engine and AI optimisation layer."*
+1. **AM** · **Arjun Mehta** · Chief Executive Officer: *"15 years in programmatic and performance marketing. Previously led growth at two adtech unicorns before founding AdexOrbit."*
+2. **PN** · **Priya Nair** · Chief Technology Officer: *"Former ML engineer at a leading DSP. Architected AdexOrbit's real-time bidding engine and AI optimisation layer."*
 3. **JO** · **James Okafor** · Chief Revenue Officer: *"Built and led sales teams across EMEA and APAC. Passionate about connecting clients to measurable marketing outcomes."*
 4. **SR** · **Sofia Reyes** · Head of Creative Strategy: *"Award-winning creative director with a decade of experience crafting brand narratives for global and regional markets."*
 
@@ -253,8 +253,8 @@ H2 **"Want Results Like These?"**, paragraph *"Tell us about your business and w
 
 ### 8.2 Two-column body (left ≈ 40%, right ≈ 60%)
 **Left, H2 "Contact Details"** + muted text *"Reach out directly or fill in the form and we'll connect you with the right team."* Then three stacked info cards (icon box + small uppercase muted label + white bold value):
-- (mail) **EMAIL** → `support@cliqorbit.com` (mailto link)
-- (globe) **WEBSITE** → `cliqorbit.com`
+- (mail) **EMAIL** → `support@adexorbit.com` (mailto link)
+- (globe) **WEBSITE** → `adexorbit.com`
 - (clock) **RESPONSE TIME** → **Within 1 business day**
 
 Then a card titled **"Services We Offer"** with a list; each item has a small blue `→` arrow icon: Programmatic Advertising · Email Marketing · Web Design & Development · Branding & Strategy · AI-Powered Marketing · General Enquiry.
@@ -288,7 +288,7 @@ Use Angular **Reactive Forms**: required validators on name, email (with `Valida
 - [ ] All 5 routes work, with the active nav link highlighted in blue.
 - [ ] All copy matches this document word for word.
 - [ ] Colours, fonts (Space Grotesk and Inter), radii, and spacing match the tokens above.
-- [ ] Orbit graphic appears in the Home hero and the "Why CliqOrbit" section (with the two floating stat chips).
+- [ ] Orbit graphic appears in the Home hero and the "Why AdexOrbit" section (with the two floating stat chips).
 - [ ] The bento grid, case-study filters, and contact form validation function.
 - [ ] Header and footer are identical on every page.
 - [ ] Responsive and no console errors; `ng build` passes.

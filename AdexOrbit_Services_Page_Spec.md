@@ -1,6 +1,6 @@
-# CliqOrbit: Services Page Specification (`/services`)
+# AdexOrbit: Services Page Specification (`/services`)
 
-**Instruction to the coding agent:** Build the **Services page** in the existing Angular project so that it matches the design and copy below **exactly**. Use all text verbatim. This file **replaces section 5 ("SERVICES page") of the main `CliqOrbit_Website_Spec.md`**. The header, footer, design tokens, fonts, buttons, and pill-badge styles are all defined in that main spec, so reuse them.
+**Instruction to the coding agent:** Build the **Services page** in the existing Angular project so that it matches the design and copy below **exactly**. Use all text verbatim. This file **replaces section 5 ("SERVICES page") of the main `AdexOrbit_Website_Spec.md`**. The header, footer, design tokens, fonts, buttons, and pill-badge styles are all defined in that main spec, so reuse them.
 
 - Route: `/services` (nav link "Services" is the active one, shown in blue).
 - Page order: **Hero → 4 service sections (alternating layout) → Final CTA → Footer.**
@@ -165,7 +165,7 @@ Then the shared **Footer** (identical to the other pages).
 - Use `RouterLink` with `fragment` or a plain `(click)` handler plus `scrollIntoView({behavior:'smooth'})` for the hero pills. Keep `scroll-margin-top` on the sections.
 - Use semantic HTML: one `<h1>`, section `<h2>`s, and `<ul>` for the feature lists. Check-circle icons are decorative (`aria-hidden="true"`).
 - Optional: add a fade-up animation on scroll (disabled for `prefers-reduced-motion`).
-- Set `<title>`: "Services | CliqOrbit" and a meta description based on the hero paragraph.
+- Set `<title>`: "Services | AdexOrbit" and a meta description based on the hero paragraph.
 
 ## 7. Acceptance checklist
 - [ ] The hero matches (pill, 2-line H1, paragraph, 4 anchor pills that scroll to the right sections).

@@ -1,10 +1,10 @@
-# PROJECT: CLIQORBIT — AI-POWERED PROGRAMMATIC ADVERTISING & DIGITAL TECHNOLOGY WEBSITE
+# PROJECT: ADEXORBIT — AI-POWERED PROGRAMMATIC ADVERTISING & DIGITAL TECHNOLOGY WEBSITE
 
 ## 1. YOUR ROLE
 
 Act as a world-class creative director, UI/UX designer, motion designer, Angular architect, frontend engineer, and digital marketing technology strategist.
 
-Design and build a complete, production-quality, visually outstanding company website for **CliqOrbit**, an ambitious technology startup focused on programmatic advertising, digital marketing, AI-powered marketing automation, lead generation, and custom software development.
+Design and build a complete, production-quality, visually outstanding company website for **AdexOrbit**, an ambitious technology startup focused on programmatic advertising, digital marketing, AI-powered marketing automation, lead generation, and custom software development.
 
 Do not create a generic digital agency template. Build a distinctive, premium, futuristic, interactive brand experience that communicates intelligence, precision, motion, automation, and measurable growth.
 
@@ -12,7 +12,7 @@ The result must feel like a combination of a premium AdTech company, an AI SaaS 
 
 ## 2. COMPANY BRAND AND POSITIONING
 
-**Company name:** CliqOrbit
+**Company name:** AdexOrbit
 
 **Primary positioning:** AI-Powered Programmatic Advertising & Marketing Technology
 
@@ -27,7 +27,7 @@ The result must feel like a combination of a premium AdTech company, an AI SaaS 
 "Where Every Click Finds Its Orbit."
 
 **Supporting message:**
-"From intelligent audience signals to AI-powered lead generation and autonomous advertising technology, CliqOrbit connects data, creativity, and software to help businesses grow smarter."
+"From intelligent audience signals to AI-powered lead generation and autonomous advertising technology, AdexOrbit connects data, creativity, and software to help businesses grow smarter."
 
 **Brand personality:**
 - Premium and globally ambitious
@@ -47,7 +47,7 @@ Study its public-facing business positioning, programmatic advertising focus, se
 
 Use it only as strategic inspiration. Do not copy its source code, exact layouts, written content, branding, graphics, or proprietary assets.
 
-Create a completely original CliqOrbit identity, with a stronger emphasis on orbital motion, click-point interactions, signal intelligence, AI-powered workflows, and the journey from advertising signals to measurable business outcomes.
+Create a completely original AdexOrbit identity, with a stronger emphasis on orbital motion, click-point interactions, signal intelligence, AI-powered workflows, and the journey from advertising signals to measurable business outcomes.
 
 ## 4. VISUAL DESIGN SYSTEM
 
@@ -65,7 +65,7 @@ Create a sophisticated visual language based on the concept of an intelligent di
 Use gradients sparingly and intentionally. Combine dark cinematic sections with selected bright, clean sections for readability and visual rhythm.
 
 ### Signature visual concept
-Build an original animated CliqOrbit visual identity using:
+Build an original animated AdexOrbit visual identity using:
 - Orbital rings and elliptical paths
 - Glowing nodes and click-point particles
 - Signal waves connecting different nodes
@@ -84,7 +84,7 @@ Avoid excessive neon, random floating elements, distracting animations, generic 
 
 ## 5. HERO SECTION — FIRST IMPRESSION
 
-The first viewport must be memorable and immediately communicate what CliqOrbit does.
+The first viewport must be memorable and immediately communicate what AdexOrbit does.
 
 Create a full-screen or near-full-screen hero with a premium dark background.
 
@@ -96,7 +96,7 @@ Main heading:
 "Turn Every Click Into Momentum."
 
 Supporting copy:
-"Smarter signals. Sharper targeting. AI-powered growth. CliqOrbit connects programmatic advertising, intelligent marketing automation, and custom technology to turn digital interactions into meaningful business opportunities."
+"Smarter signals. Sharper targeting. AI-powered growth. AdexOrbit connects programmatic advertising, intelligent marketing automation, and custom technology to turn digital interactions into meaningful business opportunities."
 
 Primary CTA: "Build Your Growth Engine"
 
@@ -108,7 +108,7 @@ Add a small trust-oriented statement such as:
 ### Right side
 Create an original, responsive, animated orbital visualization.
 
-At the center, show the CliqOrbit brand mark. Around it, place interconnected nodes labeled:
+At the center, show the AdexOrbit brand mark. Around it, place interconnected nodes labeled:
 - Audience Signals
 - AI Intelligence
 - Campaign Activation
@@ -132,7 +132,7 @@ Create the following complete website sections.
 ### A. Navigation
 
 Create a premium sticky navigation bar featuring:
-- CliqOrbit logo and custom orbit-inspired icon
+- AdexOrbit logo and custom orbit-inspired icon
 - Home
 - Solutions
 - Programmatic
@@ -192,7 +192,7 @@ Clearly label this as an educational simulation, not a live bidding engine.
 Headline:
 "From Signals to Intelligent Action."
 
-Position CliqOrbit as an AI-enabled marketing technology partner.
+Position AdexOrbit as an AI-enabled marketing technology partner.
 
 Include:
 - AI-assisted lead generation
@@ -258,7 +258,7 @@ Create a polished interactive technology diagram showing frontend applications, 
 
 Do not display unsupported client logos, certifications, partnerships, or claims of completed products.
 
-### G. Our future vision — CliqOrbit Ad Exchange
+### G. Our future vision — AdexOrbit Ad Exchange
 
 This is a signature section that differentiates the company.
 
@@ -285,11 +285,11 @@ Use animated connections and a simulated real-time auction visualization.
 Include a clear statement:
 "Conceptual platform vision — capabilities are subject to development."
 
-Do not claim that CliqOrbit currently operates a production ad exchange or supports real-time bidding unless that capability is implemented and verified.
+Do not claim that AdexOrbit currently operates a production ad exchange or supports real-time bidding unless that capability is implemented and verified.
 
 ### H. Interactive demo dashboard
 
-Build an attractive front-end demo called "CliqOrbit Intelligence Lab."
+Build an attractive front-end demo called "AdexOrbit Intelligence Lab."
 
 Include:
 - Campaign overview
@@ -326,7 +326,7 @@ Create an animated five-stage process:
 
 Connect the stages using a flowing orbital path.
 
-### J. About CliqOrbit
+### J. About AdexOrbit
 
 Headline:
 "Built by People Who Connect Ideas to Execution."
@@ -416,7 +416,7 @@ Do not expose API secrets in Angular environment files. Do not claim that an inq
 ### M. Footer
 
 Include:
-- CliqOrbit logo and tagline
+- AdexOrbit logo and tagline
 - Short company introduction
 - Services navigation
 - Technology links
@@ -548,7 +548,7 @@ Implement:
 - A floating back-to-top control
 - Small microinteractions for hover, focus, selection, and clicks
 
-The signature concept should make the visitor feel that each interaction activates a signal in the CliqOrbit ecosystem.
+The signature concept should make the visitor feel that each interaction activates a signal in the AdexOrbit ecosystem.
 
 Motion rules:
 - Use restrained easing and consistent durations.
@@ -613,7 +613,7 @@ Aim for strong Core Web Vitals and a Lighthouse score of 90+ where practical, wh
 
 Every major section must answer three questions:
 
-1. What does CliqOrbit offer?
+1. What does AdexOrbit offer?
 2. How does it help the customer?
 3. What should the customer do next?
 
@@ -622,7 +622,7 @@ Use clear CTAs such as:
 - Explore Programmatic
 - See the Intelligence Lab
 - Discuss Your Campaign
-- Build with CliqOrbit
+- Build with AdexOrbit
 - Request a Consultation
 
 Use concise, specific, credible copy. Avoid generic phrases such as "revolutionary solutions" unless supported by concrete explanations.
@@ -680,7 +680,7 @@ The final website must be visually distinctive, technically credible, responsive
 
 Its defining visual signature must be the relationship between clicks, orbital motion, audience signals, AI intelligence, and advertising outcomes.
 
-A visitor should immediately understand that CliqOrbit is building at the intersection of programmatic advertising, digital marketing, AI automation, and software engineering.
+A visitor should immediately understand that AdexOrbit is building at the intersection of programmatic advertising, digital marketing, AI automation, and software engineering.
 
 Prioritize a memorable first impression, clear business positioning, working interactions, and credible content over unnecessary visual complexity.
 

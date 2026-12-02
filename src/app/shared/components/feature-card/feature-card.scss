@@ -8,7 +8,10 @@
   padding: 25px;
   border: 1px solid var(--border);
   border-radius: 20px;
-  background: var(--bg-card);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  box-shadow: var(--glass-dark-shadow);
   display: grid;
   grid-template-columns: 24px minmax(0, 1fr);
   gap: 10px;
@@ -16,16 +19,16 @@
 }
 .feature-card:hover {
   transform: translateY(-4px);
-  border-color: var(--primary);
+  border-color: var(--fg);
 }
 .check {
   width: 24px;
   height: 24px;
-  border: 1.5px solid var(--primary);
+  border: 1.5px solid var(--fg);
   border-radius: 50%;
   display: grid;
   place-items: center;
-  color: var(--primary);
+  color: var(--fg);
   font-size: 11px;
 }
 .copy h3 {

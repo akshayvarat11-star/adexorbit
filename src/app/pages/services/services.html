@@ -1,4 +1,4 @@
-<section class="hero-section hero-grid">
+<section class="hero-section hero-grid theme-dark">
   <div class="container hero">
     <span class="pill">Our Services</span>
     <h1>End-to-End Digital Marketing Solutions</h1>
@@ -12,11 +12,11 @@
   </div>
 </section>
 
-@for (section of sections; track section.id) {
-  <app-service-section [service]="section" />
+@for (section of sections; track section.id; let i = $index) {
+  <app-service-section [service]="section" [theme]="i % 2 === 0 ? 'theme-light' : 'theme-dark'" />
 }
 
-<section class="final-cta">
+<section class="final-cta theme-dark">
   <div class="container">
     <h2>Ready to Get Started?</h2>
     <p>Tell us about your goals and we'll recommend the right combination of services for your business.</p>

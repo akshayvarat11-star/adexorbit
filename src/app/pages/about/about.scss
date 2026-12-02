@@ -39,7 +39,7 @@
   border-left: 1px solid var(--border);
 }
 .stats-grid strong {
-  color: var(--primary);
+  color: var(--fg);
   font: 700 41px 'Space Grotesk';
 }
 .stats-grid span {
@@ -66,7 +66,10 @@
 .team-grid article {
   border: 1px solid var(--border);
   border-radius: 20px;
-  background: var(--bg-card);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  box-shadow: var(--glass-dark-shadow);
 }
 .story-card {
   padding: 40px;
@@ -82,10 +85,12 @@
   height: 60px;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(31, 107, 255, 0.25);
+  border: 1px solid var(--border);
   border-radius: 14px;
-  background: var(--primary-soft);
-  color: #80a9ff;
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  color: var(--fg);
 }
 .info-row span,
 .headquartered span {
@@ -166,9 +171,11 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  border: 1px solid rgba(31, 107, 255, 0.5);
-  background: var(--primary-soft);
-  color: #80a9ff;
+  border: 1px solid var(--border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  color: var(--fg);
   font: 700 17px 'Space Grotesk';
 }
 .team-grid h3 {
@@ -196,7 +203,7 @@
 .team-grid span {
   display: block;
   margin: 8px 0 16px;
-  color: var(--primary);
+  color: var(--fg);
 }
 .team-grid p {
   color: var(--text-muted);

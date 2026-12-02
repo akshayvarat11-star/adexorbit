@@ -9,7 +9,7 @@ import { FeatureCard } from '../../shared/components/feature-card/feature-card';
   standalone: true,
   imports: [RouterLink, StatBox, FeatureCard],
   template: `
-    <section [id]="service().id" class="service-section" [class.reverse]="service().reverse">
+    <section [id]="service().id" class="service-section" [class.reverse]="service().reverse" [class.theme-dark]="theme() === 'theme-dark'" [class.theme-light]="theme() === 'theme-light'">
       <div class="container service-grid">
         <div class="service-info">
           <div class="eyebrow-row">
@@ -42,4 +42,5 @@ import { FeatureCard } from '../../shared/components/feature-card/feature-card';
 })
 export class ServiceSection {
   service = input.required<ServiceSectionData>();
+  theme = input<'theme-dark' | 'theme-light'>('theme-light');
 }

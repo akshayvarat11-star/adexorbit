@@ -1,6 +1,7 @@
 .footer {
-  border-top: 1px solid var(--border);
-  background: var(--bg-page);
+  border-top: 1px solid rgba(255,255,255,0.14);
+  background: #000000;
+  color: #ffffff;
 }
 .footer-grid {
   display: grid;
@@ -22,7 +23,7 @@
 .footer-brand p {
   max-width: 470px;
   margin: 24px 0;
-  color: var(--text-muted);
+  color: rgba(255,255,255,0.70);
   line-height: 1.7;
 }
 .socials {
@@ -34,7 +35,7 @@
   height: 44px;
   display: grid;
   place-items: center;
-  border: 1px solid var(--border);
+  border: 1px solid rgba(255,255,255,0.14);
   border-radius: 10px;
   text-decoration: none;
 }
@@ -48,7 +49,7 @@
 .footer-grid div:not(.footer-brand):not(.socials) a {
   display: block;
   margin: 12px 0;
-  color: var(--text-muted);
+  color: rgba(255,255,255,0.70);
   text-decoration: none;
   overflow-wrap: anywhere;
 }
@@ -60,8 +61,8 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-top: 1px solid var(--border);
-  color: var(--text-muted);
+  border-top: 1px solid rgba(255,255,255,0.14);
+  color: rgba(255,255,255,0.70);
   font-size: 12px;
 }
 @media (max-width: 900px) {

@@ -30,7 +30,10 @@
   padding: 13px 18px;
   border: 1px solid var(--border);
   border-radius: 999px;
-  color: white;
+  color: var(--fg);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
   text-decoration: none;
   font-size: 15px;
   font-weight: 500;
@@ -38,7 +41,7 @@
 }
 .hero-pills a:hover {
   transform: translateY(-2px);
-  border-color: var(--primary);
+  border-color: var(--fg);
 }
 .final-cta {
   padding: clamp(64px, 8vw, 96px) 0;

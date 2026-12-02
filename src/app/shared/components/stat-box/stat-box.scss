@@ -8,11 +8,13 @@
   text-align: center;
   border: 1px solid var(--border);
   border-radius: 16px;
-  background: rgba(15, 32, 64, 0.35);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
 }
 .stat-box strong {
   max-width: 150px;
-  color: var(--primary);
+  color: var(--fg);
   font:
     700 34px 'Space Grotesk',
     sans-serif;

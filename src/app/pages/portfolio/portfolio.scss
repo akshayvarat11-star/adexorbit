@@ -2,7 +2,7 @@
   position: relative;
   min-height: 500px;
   background:
-    linear-gradient(rgba(10, 22, 40, 0.9), rgba(10, 22, 40, 0.94)),
+    linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.94)),
     url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&q=80')
       center/cover;
 }
@@ -10,8 +10,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(31, 107, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(31, 107, 255, 0.05) 1px, transparent 1px);
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
   background-size: 75px 75px;
 }
 .centered {
@@ -44,12 +44,16 @@
   border: 1px solid var(--border);
   border-radius: 999px;
   background: transparent;
-  color: white;
+  color: var(--fg);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
 }
 .filters button.active {
-  border-color: var(--primary);
-  background: var(--primary);
-  box-shadow: 0 8px 25px rgba(31, 107, 255, 0.25);
+  border-color: var(--fg);
+  background: var(--fg);
+  color: var(--bg);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
 }
 .case-grid {
   display: grid;
@@ -60,12 +64,14 @@
   padding: 32px;
   border: 1px solid var(--border);
   border-radius: 20px;
-  background: var(--bg-card);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
   transition: 0.2s;
 }
 .case-card:hover {
   transform: translateY(-5px);
-  border-color: var(--primary);
+  border-color: var(--fg);
 }
 .case-top {
   display: flex;
@@ -79,7 +85,7 @@
 .category strong {
   display: block;
   font-size: 10px;
-  color: var(--primary);
+  color: var(--fg);
 }
 .category span:not(.mini-icon) {
   display: block;
@@ -88,13 +94,13 @@
   font-size: 10px;
 }
 .category.green strong {
-  color: var(--tag-green);
+  color: var(--fg);
 }
 .category.orange strong {
-  color: var(--tag-orange);
+  color: var(--fg);
 }
 .category.purple strong {
-  color: var(--tag-purple);
+  color: var(--fg);
 }
 .mini-icon {
   font-size: 15px;
@@ -132,7 +138,7 @@
 }
 .metrics strong {
   display: block;
-  color: var(--primary);
+  color: var(--fg);
   font: 700 24px 'Space Grotesk';
 }
 .metrics span {
@@ -144,7 +150,7 @@
 .case-card > a {
   display: inline-block;
   margin-top: 26px;
-  color: var(--primary);
+  color: var(--fg);
   text-decoration: none;
   font-weight: 700;
 }

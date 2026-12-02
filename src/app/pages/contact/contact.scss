@@ -39,17 +39,19 @@
   padding: 18px;
   border: 1px solid var(--border);
   border-radius: 14px;
-  background: var(--bg-card);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
 }
 .icon {
   width: 60px;
   height: 60px;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(31, 107, 255, 0.25);
+  border: 1px solid var(--border);
   border-radius: 14px;
-  background: var(--primary-soft);
-  color: #80a9ff;
+  background: var(--glass-bg);
+  color: var(--fg);
 }
 .info-card span {
   display: block;
@@ -67,7 +69,9 @@
   padding: 28px;
   border: 1px solid var(--border);
   border-radius: 20px;
-  background: var(--bg-card);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
 }
 .offers h3 {
   margin-bottom: 18px;
@@ -80,13 +84,15 @@
   text-decoration: none;
 }
 .offers a span {
-  color: var(--primary);
+  color: var(--fg);
 }
 .form-card {
   padding: 50px;
   border: 1px solid var(--border);
   border-radius: 24px;
-  background: var(--bg-card);
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
 }
 .form-card h2 {
   margin-bottom: 32px;
@@ -112,8 +118,10 @@
   width: 100%;
   border: 1px solid var(--border);
   border-radius: 12px;
-  background: var(--bg-input);
-  color: white;
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  color: var(--fg);
 }
 .form-card input,
 .form-card select {
@@ -126,8 +134,8 @@
 .form-card input:focus,
 .form-card select:focus,
 .form-card textarea:focus {
-  border-color: var(--primary);
-  outline: 3px solid rgba(31, 107, 255, 0.15);
+  border-color: var(--fg);
+  outline: 2px solid var(--fg);
 }
 .form-card input::placeholder,
 .form-card textarea::placeholder {
@@ -136,7 +144,7 @@
 .form-card small {
   display: block;
   margin-top: 7px;
-  color: #ff8a8a;
+  color: var(--fg);
 }
 .form-card button {
   width: 100%;
@@ -149,10 +157,10 @@
 .success {
   margin-top: 18px;
   padding: 14px;
-  border: 1px solid rgba(16, 185, 129, 0.35);
+  border: 1px solid var(--border);
   border-radius: 10px;
-  background: rgba(16, 185, 129, 0.08);
-  color: #86efac;
+  background: var(--glass-bg);
+  color: var(--fg);
 }
 @media (max-width: 900px) {
   .contact-grid {

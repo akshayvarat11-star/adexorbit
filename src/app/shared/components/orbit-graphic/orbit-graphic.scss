@@ -8,6 +8,7 @@
   max-width: 100%;
   aspect-ratio: 1;
   margin: auto;
+  animation: orbit-turn 40s linear infinite;
 }
 .ring {
   position: absolute;
@@ -132,6 +133,9 @@
     transform: translate(-50%, -50%) scale(1.08);
   }
 }
+@keyframes orbit-turn {
+  to { transform: rotate(360deg); }
+}
 @media (max-width: 768px) {
   .orbit {
     width: 330px;
@@ -195,4 +199,7 @@
     max-width: none;
     zoom: 0.66;
   }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orbit, .core { animation: none; }
 }

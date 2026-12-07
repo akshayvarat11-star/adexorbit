@@ -1,0 +1,63 @@
+:host { display: block; }
+.page-hero-grid { display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,.95fr); align-items: center; gap: clamp(32px,6vw,80px); }
+.page-hero h1 { max-width: 720px; margin: 16px 0; }
+.page-hero p { max-width: 68ch; margin: 16px 0; color: var(--text-1); }
+.page-hero .primary-btn { margin-top: 12px; }
+.status { margin: 18px 0; }
+.concept-wrap { min-width: 0; }
+.concept-scene { position: relative; min-height: 360px; padding: 38px 28px; overflow: hidden; }
+.browser { position: relative; width: 90%; min-height: 250px; overflow: hidden; border: 1px solid var(--line-strong); border-radius: 12px; background: rgba(0,0,0,.62); }
+.browser-bar { height: 34px; display: flex; align-items: center; gap: 5px; border-bottom: 1px solid var(--line); padding: 0 12px; color: var(--text-2); font-size: .65rem; }
+.browser-bar i { width: 6px; height: 6px; border-radius: 50%; background: #777; }
+.browser-bar span { margin-left: auto; }
+.banner { height: 105px; display: flex; align-items: flex-start; justify-content: center; flex-direction: column; gap: 8px; margin: 18px; border: 1px solid var(--line); border-radius: 8px; padding: 14px; background: linear-gradient(110deg,rgba(255,255,255,.1),rgba(255,255,255,.025)); }
+.placeholder-line, .phone-ad > span, .phone-popup > span { width: 62%; height: 6px; border-radius: 99px; background: rgba(255,255,255,.7); }
+.placeholder-line.short { width: 38%; height: 4px; background: rgba(255,255,255,.3); }
+.placeholder-button { width: 54px; height: 16px; border: 1px solid rgba(255,255,255,.55); border-radius: 99px; }
+.carousel { display: flex; gap: 8px; padding: 0 18px; }
+.carousel span { height: 42px; flex: 1; border: 1px solid var(--line); border-radius: 6px; background: rgba(255,255,255,.045); }
+.phone { position: absolute; right: 7%; bottom: 18px; width: 102px; height: 215px; border: 2px solid rgba(255,255,255,.7); border-radius: 20px; padding: 20px 8px 8px; background: #080808; box-shadow: 0 14px 35px rgba(0,0,0,.6); }
+.phone-notch { position: absolute; top: 7px; left: 36px; width: 28px; height: 4px; border-radius: 99px; background: rgba(255,255,255,.4); }
+.phone-ad { height: 112px; display: flex; justify-content: center; flex-direction: column; gap: 7px; border: 1px solid var(--line); border-radius: 6px; padding: 8px; background: rgba(255,255,255,.07); }
+.phone-ad > span { width: 90%; height: 4px; }
+.phone-ad > span + span { width: 62%; }
+.phone-ad i { width: 35px; height: 12px; border: 1px solid var(--line-strong); border-radius: 99px; }
+.phone-popup { position: absolute; right: 4px; bottom: 24px; width: 72px; height: 49px; display: flex; flex-direction: column; justify-content: center; gap: 5px; border: 1px solid var(--line-strong); border-radius: 6px; padding: 7px; background: #171717; }
+.phone-popup > span { width: 90%; height: 3px; }
+.phone-popup > span + span { width: 55%; }
+.concept-caption { margin: 12px 0 0; color: var(--text-2); font-size: .78rem; text-align: center; }
+.section-heading { max-width: 850px; margin: 12px 0 18px; }
+.section-lead { max-width: 72ch; margin-bottom: 30px; color: var(--text-1); }
+.card-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+.card { min-width: 0; padding: 25px; }
+.card-number { color: var(--text-2); font-size: .8rem; letter-spacing: .15em; }
+.card h3 { margin: 28px 0 10px; }
+.card p { color: var(--text-1); font-size: .92rem; }
+.workflow-grid { display: grid; grid-template-columns: .8fr 1.2fr; align-items: start; gap: 48px; }
+.workflow { display: grid; gap: 0; margin: 0; padding: 12px 24px; list-style: none; }
+.workflow li { display: grid; grid-template-columns: 36px minmax(0,1fr); align-items: start; gap: 13px; padding: 17px 0; }
+.workflow li + li { border-top: 1px solid var(--line); }
+.workflow li > span { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid var(--line-strong); border-radius: 50%; font-size: .8rem; }
+.workflow p { color: var(--text-1); font-size: .93rem; }
+.distribution { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: clamp(26px,5vw,48px); }
+.distribution h2 { margin: 14px 0; }
+.distribution p { max-width: 68ch; color: var(--text-1); }
+.distribution .text-link { flex: 0 0 auto; }
+.audience-list { max-width: 880px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 28px 0 0; padding: 0; list-style: none; }
+.audience-list li { display: flex; align-items: flex-start; gap: 12px; border: 1px solid var(--line); border-radius: var(--r-sm); padding: 15px; color: var(--text-1); font-size: .92rem; }
+.audience-list li span { color: #fff; }
+.closing-panel { padding: clamp(26px,5vw,52px); }
+.closing-panel h2 { max-width: 800px; margin: 18px 0 12px; }
+.closing-panel p { max-width: 68ch; margin-bottom: 22px; color: var(--text-1); }
+@media (max-width: 900px) {
+  .page-hero-grid, .workflow-grid { grid-template-columns: 1fr; }
+  .concept-wrap { width: min(100%,550px); margin-inline: auto; }
+  .workflow-grid { gap: 16px; }
+}
+@media (max-width: 640px) {
+  .card-grid, .audience-list { grid-template-columns: 1fr; }
+  .concept-scene { min-height: 290px; padding: 28px 15px; }
+  .browser { min-height: 205px; }
+  .phone { transform: scale(.85); transform-origin: bottom right; }
+  .distribution { align-items: flex-start; flex-direction: column; }
+}

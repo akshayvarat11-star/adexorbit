@@ -1,0 +1,690 @@
+ADEXORBIT PROJECT CONTENT AND CONTEXT
+====================================
+
+PROJECT CONTEXT
+---------------
+
+Project name: AdexOrbit
+Framework: Angular 21.2
+Purpose: AI-powered digital marketing and programmatic advertising website
+Primary domain: adexorbit.com
+Support email: support@adexorbit.com
+Package scripts:
+- ng: ng
+- start: ng serve
+- build: ng build
+- watch: ng build --watch --configuration development
+- test: ng test
+- deploy: npm run build && wrangler deploy
+- preview: npm run build && wrangler dev
+
+Routes and page titles:
+- /: AdexOrbit | AI-Powered Marketing Platform
+- /services: Services | AdexOrbit
+- /about: About | AdexOrbit
+- /portfolio: Case Studies | AdexOrbit
+- /contact: Contact | AdexOrbit
+- Unknown routes redirect to /
+
+Default browser title:
+AdexOrbit | Programmatics Marketing Platform
+
+Default browser description:
+AdexOrbit blends programmatic advertising, AI automation, and digital innovation to turn audience signals into measurable growth.
+
+Home-page route description:
+AdexOrbit delivers AI-powered programmatic advertising, precision marketing, and cutting-edge digital solutions.
+
+GLOBAL NAVIGATION
+-----------------
+
+Home
+Services
+About
+Case Studies
+Contact
+
+Get Started
+Toggle navigation
+
+AdexOrbit home
+
+FOOTER
+------
+
+Powering the future of digital advertising with AI-driven programmatic solutions, precision marketing, and cutting-edge technology for businesses worldwide.
+
+LinkedIn
+X (Twitter)
+
+SERVICES
+Programmatic Advertising
+Email Marketing
+Web Design & Development
+Branding & Strategy
+AI-Powered Marketing
+
+COMPANY
+About Us
+Case Studies
+Contact
+Privacy Policy
+Terms of Service
+
+CONTACT
+support@adexorbit.com
+adexorbit.com
+
+© 2026 AdexOrbit. All rights reserved.
+
+Powering Digital Growth Worldwide
+
+GLOBAL ACCESSIBILITY AND ALTERNATIVE TEXT
+----------------------------------------
+
+Main navigation
+AdexOrbit
+Toggle navigation
+AdexOrbit home
+LinkedIn
+X (Twitter)
+Jump to a service
+Programmatic Ads
+Email Marketing
+Web Design
+Branding
+Decorative orbit graphic
+
+README CONTENT
+--------------
+
+# AdexOrbit
+
+This project was generated using Angular CLI version 21.2.29.
+
+Development server
+
+To start a local development server, run:
+
+ng serve
+
+Once the server is running, open your browser and navigate to http://localhost:4200/. The application will automatically reload whenever you modify any of the source files.
+
+Code scaffolding
+
+Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+
+ng generate component component-name
+
+For a complete list of available schematics (such as components, directives, and pipes), run:
+
+ng generate --help
+
+Building
+
+To build the project run:
+
+ng build
+
+This will compile your project and store the build artifacts in the dist/ directory. By default, the production build optimizes your application for performance and speed.
+
+Running unit tests
+
+To execute unit tests with the Vitest test runner, use the following command:
+
+ng test
+
+Running end-to-end tests
+
+For end-to-end (e2e) testing, run:
+
+ng e2e
+
+Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+
+Additional Resources
+
+For more information on using the Angular CLI, including detailed command references, visit the Angular CLI Overview and Command Reference page.
+
+HOME PAGE
+---------
+
+Pill: AI-Powered Marketing Platform
+
+Heading:
+Powering the Future of Digital Advertising
+
+Intro:
+AdexOrbit delivers AI-powered programmatic advertising, precision marketing, and cutting-edge digital solutions that drive measurable growth for businesses worldwide.
+
+Actions:
+Get Started →
+Our Services
+
+Hero statistics:
+500+
+Clients Served
+
+10B+
+Ad Impressions
+
+15+
+Countries
+
+98%
+Client Retention
+
+Industries heading:
+INDUSTRIES WE SERVE
+
+Advertisers
+Publishers
+Ad Agencies
+E-commerce Brands
+Tech Companies
+Media Companies
+
+WHAT WE DO
+
+Heading:
+End-to-end digital marketing solutions engineered for performance
+
+Programmatic Advertising
+Real-time bidding and AI-driven ad placement across premium inventory. Reach your audience with precision at scale.
+10B+ impressions delivered
+
+Email Marketing
+Automated, personalized email campaigns that convert. From drip sequences to broadcast campaigns.
+45% avg. open rate
+
+Web Design & Development
+High-performance websites and digital experiences built for conversion and brand impact.
+200+ sites launched
+
+Branding & Strategy
+Cohesive brand identities and go-to-market strategies that position you ahead of the competition.
+Full-spectrum brand systems
+
+WHY ADEXORBIT
+
+Heading:
+Why AdexOrbit
+
+Intro:
+We combine deep industry expertise with proprietary AI technology to deliver results that matter.
+
+AI-Powered Optimization
+Machine learning algorithms continuously optimize your campaigns for maximum ROI.
+
+Real-Time Bidding
+Access premium ad inventory through our advanced RTB infrastructure with millisecond response times.
+
+Custom Solutions
+Every strategy is built from scratch for your business — no templates, no one-size-fits-all.
+
+Global Reach
+Operate across 15+ countries with localized expertise and global-scale infrastructure.
+
+Visual statistics:
+10B+
+Ad Impressions
+
+98%
+Retention Rate
+
+CTA:
+Ready to Accelerate Your Digital Growth?
+Join 500+ businesses already growing with AdexOrbit's AI-powered marketing platform.
+Start Your Journey →
+View Case Studies
+
+SERVICES PAGE
+-------------
+
+Pill:
+Our Services
+
+Heading:
+End-to-End Digital Marketing Solutions
+
+Intro:
+From programmatic advertising to brand strategy, we engineer every service for measurable performance and lasting growth.
+
+Services page navigation:
+Programmatic Ads
+Email Marketing
+Web Design
+Branding
+
+Final CTA:
+Ready to Get Started?
+Tell us about your goals and we'll recommend the right combination of services for your business.
+Talk to Our Team →
+
+SERVICE: PROGRAMMATIC ADVERTISING
+---------------------------------
+
+Eyebrow:
+PROGRAMMATIC ADVERTISING
+
+Title:
+Reach the Right Audience at the Right Moment
+
+Description:
+Our AI-driven programmatic platform connects your brand to premium inventory across display, video, native, and connected TV — in real time. We combine data science with creative strategy to deliver campaigns that perform at scale.
+
+Statistics:
+10B+
+Ad Impressions Delivered
+
+3.2x
+Average ROAS
+
+< 50ms
+Bid Response Time
+
+Features:
+Real-Time Bidding (RTB)
+Access premium inventory through our advanced RTB infrastructure with millisecond-level decisioning.
+
+AI Audience Targeting
+Machine learning models identify and reach your highest-value audience segments across channels.
+
+Cross-Channel Delivery
+Unified campaigns across display, video, native, CTV, and mobile in-app environments.
+
+Brand Safety Controls
+Contextual filtering and third-party verification ensure your ads appear in brand-safe environments.
+
+Transparent Reporting
+Real-time dashboards with full impression-level transparency and attribution modelling.
+
+Continuous Optimisation
+Automated bid and creative optimisation that improves performance throughout the campaign lifecycle.
+
+SERVICE: EMAIL MARKETING
+------------------------
+
+Eyebrow:
+EMAIL MARKETING
+
+Title:
+Campaigns That Convert, Sequences That Retain
+
+Description:
+We design and deploy email programmes that move people — from first touch to loyal customer. Our team handles strategy, copywriting, design, automation, and deliverability so every send counts.
+
+Statistics:
+45%
+Average Open Rate
+
+8.7%
+Average Click Rate
+
+500M+
+Emails Sent
+
+Features:
+Automated Drip Sequences
+Behaviour-triggered journeys that nurture leads and onboard customers without manual effort.
+
+Broadcast Campaigns
+High-impact sends for product launches, promotions, and announcements — built to land in the inbox.
+
+Segmentation & Personalisation
+Dynamic content and audience segmentation that makes every email feel one-to-one.
+
+Deliverability Management
+Domain warming, authentication setup, and list hygiene to protect your sender reputation.
+
+A/B & Multivariate Testing
+Systematic testing of subject lines, content, and send times to continuously lift performance.
+
+Analytics & Reporting
+Full-funnel attribution from open to conversion, with actionable insights after every campaign.
+
+SERVICE: WEB DESIGN & DEVELOPMENT
+---------------------------------
+
+Eyebrow:
+WEB DESIGN & DEVELOPMENT
+
+Title:
+Websites Built for Performance and Conversion
+
+Description:
+We build fast, accessible, and visually compelling digital experiences — from marketing sites to complex web applications. Every project is engineered for speed, SEO, and conversion from the ground up.
+
+Statistics:
+200+
+Sites Launched
+
+< 1.5s
+Average Load Time
+
+99.9%
+Uptime SLA
+
+Features:
+UX & UI Design
+Research-led design that balances aesthetics with usability, guiding visitors toward conversion.
+
+High-Performance Development
+Modern tech stacks optimised for Core Web Vitals, SEO, and lightning-fast load times.
+
+Conversion Rate Optimisation
+Landing pages and user flows designed and tested to maximise lead generation and sales.
+
+CMS Integration
+Headless and traditional CMS setups that give your team full content control without developer dependency.
+
+E-commerce Solutions
+Custom storefronts and checkout experiences built for scale, with seamless payment integration.
+
+Ongoing Support & Maintenance
+Proactive monitoring, security updates, and iterative improvements to keep your site performing.
+
+SERVICE: BRANDING & STRATEGY
+----------------------------
+
+Eyebrow:
+BRANDING & STRATEGY
+
+Title:
+Brands That Stand Out and Last
+
+Description:
+We craft cohesive brand identities and go-to-market strategies that position you ahead of the competition. From naming and visual identity to messaging frameworks and launch plans, we build brands with purpose.
+
+Statistics:
+150+
+Brands Built
+
+15+
+Countries
+
+Full-Spectrum
+Brand Systems
+
+Features:
+Brand Identity Design
+Logo, colour palette, typography, and visual language that communicate your brand's essence.
+
+Brand Strategy
+Positioning, differentiation, and competitive analysis that define where your brand plays and how it wins.
+
+Messaging & Tone of Voice
+Clear, consistent messaging frameworks and copy guidelines that unify every customer touchpoint.
+
+Go-to-Market Planning
+Launch strategies that align product, marketing, and sales for maximum market impact.
+
+Brand Guidelines
+Comprehensive brand books that ensure consistency across every team, agency, and channel.
+
+Rebranding & Refresh
+Strategic evolution of existing brands — preserving equity while modernising for new audiences.
+
+ABOUT PAGE
+----------
+
+Pill:
+About AdexOrbit
+
+Heading:
+We're the Team Behind the Numbers
+
+Intro:
+AdexOrbit was built by marketers and engineers who believed digital advertising could be smarter, faster, and more transparent. That belief still drives everything we do.
+
+Statistics:
+2018
+Year Founded
+
+500+
+Clients Worldwide
+
+80+
+Team Members
+
+15+
+Countries
+
+Our Story
+
+AdexOrbit was founded with a single conviction: that most businesses were leaving enormous value on the table because their digital marketing was reactive, fragmented, and opaque. We set out to change that.
+
+Starting with a small team of programmatic specialists and data scientists, we built our own AI-driven bidding infrastructure from the ground up — one that could make smarter decisions in milliseconds and explain every one of them.
+
+Today, AdexOrbit operates across 15+ countries, has delivered over 10 billion ad impressions, and works with 500+ clients ranging from ambitious startups to global enterprises. The mission hasn't changed: make every marketing dollar work harder.
+
+Founded
+2018
+
+Team Size
+80+ people
+
+Global Reach
+15+ countries
+
+Headquartered in
+Global — offices across APAC, EMEA & Americas
+
+Mission & Vision
+
+OUR MISSION
+To give every business — regardless of size — access to the same AI-powered marketing intelligence that was once reserved for the world's largest brands.
+
+OUR VISION
+A world where marketing spend is never wasted: where every impression, email, and touchpoint is precisely targeted, transparently reported, and continuously optimised.
+
+What We Stand For
+
+Transparency First
+We believe clients deserve to see exactly where their budget goes and why every decision was made. No black boxes.
+
+Performance Over Promises
+We measure success in results — ROAS, conversions, retention — not vanity metrics or inflated impressions.
+
+Technology with Purpose
+We build and deploy AI not for its own sake, but because it genuinely makes campaigns smarter and clients more competitive.
+
+Long-Term Partnerships
+Our 98% client retention rate reflects our belief that the best work happens when we grow alongside our clients.
+
+Global Thinking
+With teams and clients across 15+ countries, we bring international perspective to every campaign we run.
+
+Continuous Improvement
+Markets shift, algorithms evolve, and audiences change. We stay ahead so our clients always have the edge.
+
+Leadership Team
+
+Experienced operators who have built and scaled digital marketing programmes across industries and continents.
+
+Neha Kadam
+Director
+5 years in marketing and performance marketing. Previously led growth at two adtech unicorns before founding AdexOrbit.
+
+Akshay Varat
+Chief Technology Officer
+Former ML engineer at a leading DSP. Architected AdexOrbit's real-time bidding engine and AI optimisation layer.
+
+Sorabh Das
+Chief Revenue Officer
+Built and led sales teams across EMEA and APAC. Passionate about connecting clients to measurable marketing outcomes.
+
+Radha Tangde
+Head of Creative Strategy
+Award-winning creative director with a decade of experience crafting brand narratives for global and regional markets.
+
+CTA:
+Ready to Work With Us?
+Whether you're launching a new campaign or rethinking your entire marketing strategy, we'd love to hear about your goals.
+Get in Touch →
+
+PORTFOLIO / CASE STUDIES PAGE
+-----------------------------
+
+Pill:
+Case Studies
+
+Heading:
+Results That Speak for Themselves
+
+Intro:
+Real campaigns, real clients, real numbers. Here's what we've built together.
+
+Filters:
+All
+Programmatic
+Email Marketing
+Web Design
+Branding
+
+FINEDGE TECHNOLOGIES
+PROGRAMMATIC ADVERTISING
+Fintech
+APAC
+90 days
+340% increase in qualified leads within 90 days
+340%
+Increase in Qualified Leads
+2.8x
+ROAS Improvement
+62%
+Reduction in CPL
+
+LUMARA BEAUTY
+EMAIL MARKETING
+E-commerce / Beauty
+Global
+3 weeks
+58% open rate and $2.1M in attributed revenue from a single launch sequence
+58%
+Average Open Rate
+$2.1M
+Attributed Revenue
+12.4%
+Click-to-Purchase Rate
+
+MERIDIAN LOGISTICS
+WEB DESIGN & DEVELOPMENT
+Logistics & Supply Chain
+EMEA
+8 weeks
+New site delivers 4.2x more inbound enquiries at 1.1s load time
+4.2x
+More Inbound Enquiries
+1.1s
+Average Load Time
+91
+Google PageSpeed Score
+
+VANTARA HEALTH
+BRANDING & STRATEGY
+Healthcare Technology
+Americas
+6 months
+Full rebrand drives 210% growth in enterprise pipeline in 6 months
+210%
+Enterprise Pipeline Growth
+3.5x
+Increase in Demo Requests
+6
+Months to Results
+
+SOLARNOVA ENERGY
+PROGRAMMATIC ADVERTISING
+Clean Energy
+Americas & EMEA
+5 months
+Scaled from 3 to 11 markets while maintaining sub-$18 CPL
+11
+Markets Activated
+$18
+Blended CPL Maintained
+290%
+Total Lead Volume Growth
+
+KOVA RETAIL GROUP
+EMAIL MARKETING
+Retail
+APAC
+Ongoing
+Automated retention programme reduces churn by 34% year-on-year
+34%
+Reduction in Churn
+2.6x
+Increase in Repeat Purchase Rate
+47%
+Revenue from Automated Flows
+
+View case details →
+
+CTA:
+Want Results Like These?
+Tell us about your business and we'll show you what's possible.
+Start a Conversation →
+
+CONTACT PAGE
+------------
+
+Pill:
+Get in Touch
+
+Heading:
+Let’s Build Something Great Together
+
+Intro:
+Tell us about your goals and we'll get back to you within one business day.
+
+Contact Details
+
+Reach out directly or fill in the form and we'll connect you with the right team.
+
+EMAIL
+support@adexorbit.com
+
+WEBSITE
+adexorbit.com
+
+RESPONSE TIME
+Within 1 business day
+
+Services We Offer:
+Programmatic Advertising
+Email Marketing
+Web Design & Development
+Branding & Strategy
+AI-Powered Marketing
+General Enquiry
+
+Send Us a Message
+
+Full Name *
+Jane Smith
+Full Name is required.
+
+Email Address *
+jane@company.com
+Enter a valid email address.
+
+Company / Organisation
+Your company name
+
+Service of Interest *
+Select a service...
+
+Message *
+Tell us about your project, goals, or any questions you have...
+Message is required.
+
+Send Message →
+
+Thanks! We'll get back to you within one business day.
+
+SERVICE-CARD PLACEHOLDER
+------------------------
+
+service-card works!

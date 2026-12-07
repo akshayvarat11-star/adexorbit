@@ -1,20 +1,201 @@
-<section class="hero-section hero-grid theme-dark">
-  <div class="container hero">
-    <div class="hero-copy"><span class="pill">AI-Powered Marketing Platform</span><h1>Powering the Future of Digital Advertising</h1><p>AdexOrbit delivers AI-powered programmatic advertising, precision marketing, and cutting-edge digital solutions that drive measurable growth for businesses worldwide.</p><div class="hero-actions"><a class="primary-btn" routerLink="/contact">Get Started →</a><a class="secondary-btn" routerLink="/services">Our Services</a></div><div class="hero-stats"><div><strong>500+</strong><span>Clients Served</span></div><div><strong>10B+</strong><span>Ad Impressions</span></div><div><strong>15+</strong><span>Countries</span></div><div><strong>98%</strong><span>Client Retention</span></div></div></div>
-    <app-orbit-graphic />
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">THE NEXT ORBIT OF DIGITAL ADVERTISING</span>
+      <h1>From Creative Ideas to Global Advertising.</h1>
+      <p>Your next big idea deserves more than a place on the drawing board. AdExOrbit is building a connected programmatic advertising ecosystem that brings advertising technology, creative workflows and campaign distribution closer together.</p>
+      <p>Connect with the right advertising infrastructure today—and explore the tools we're building to make tomorrow's campaigns simpler, smarter and more connected.</p>
+      <div class="hero-actions">
+        <a class="primary-btn" routerLink="/" fragment="contact">Talk to Our Team <span aria-hidden="true">→</span></a>
+        <a class="secondary-btn" routerLink="/" fragment="platform">Explore Our Ecosystem</a>
+      </div>
+      <p class="status-line"><span aria-hidden="true"></span>Our advertising exchange is active. Creative and campaign tools are in development.</p>
+    </div>
+    <div class="hero-art">
+      <app-orbit-graphic />
+      <div class="orbit-label label-advertisers">Advertisers</div>
+      <div class="orbit-label label-dsp">DSP</div>
+      <div class="orbit-label label-exchange">Exchange</div>
+      <div class="orbit-label label-ssp">SSP</div>
+      <div class="orbit-label label-publishers">Publishers</div>
+    </div>
   </div>
 </section>
-<section class="industry-strip theme-light"><div class="container industry-row"><span class="industry-label">INDUSTRIES WE SERVE</span><span>Advertisers</span><i>•</i><span>Publishers</span><i>•</i><span>Ad Agencies</span><i>•</i><span>E-commerce Brands</span><i>•</i><span>Tech Companies</span><i>•</i><span>Media Companies</span></div></section>
-<section class="section theme-light"><div class="container"><span class="eyebrow">WHAT WE DO</span><h2 class="section-title">End-to-end digital marketing solutions engineered for performance</h2><div class="bento">
-  <article class="service-card wide"><div class="icon">⚡</div><h3>Programmatic Advertising</h3><p>Real-time bidding and AI-driven ad placement across premium inventory. Reach your audience with precision at scale.</p><span class="tag">10B+ impressions delivered</span></article>
-  <article class="service-card"><div class="icon">↗</div><h3>Email Marketing</h3><p>Automated, personalized email campaigns that convert. From drip sequences to broadcast campaigns.</p><span class="tag tag-green">45% avg. open rate</span></article>
-  <article class="service-card"><div class="icon">⚙</div><h3>Web Design &amp; Development</h3><p>High-performance websites and digital experiences built for conversion and brand impact.</p><span class="tag tag-orange">200+ sites launched</span></article>
-  <article class="service-card wide"><div class="icon">◎</div><h3>Branding &amp; Strategy</h3><p>Cohesive brand identities and go-to-market strategies that position you ahead of the competition.</p><span class="tag tag-purple">Full-spectrum brand systems</span></article>
-</div></div></section>
-<section class="section why-section theme-dark"><div class="container why-grid"><div><span class="eyebrow">WHY ADEXORBIT</span><h2 class="section-title">Why AdexOrbit</h2><p class="why-intro">We combine deep industry expertise with proprietary AI technology to deliver results that matter.</p><div class="features">
-  <div class="feature"><div class="icon">⚡</div><div><h3>AI-Powered Optimization</h3><p>Machine learning algorithms continuously optimize your campaigns for maximum ROI.</p></div></div>
-  <div class="feature"><div class="icon">↗</div><div><h3>Real-Time Bidding</h3><p>Access premium ad inventory through our advanced RTB infrastructure with millisecond response times.</p></div></div>
-  <div class="feature"><div class="icon">⚙</div><div><h3>Custom Solutions</h3><p>Every strategy is built from scratch for your business — no templates, no one-size-fits-all.</p></div></div>
-  <div class="feature"><div class="icon">◎</div><div><h3>Global Reach</h3><p>Operate across 15+ countries with localized expertise and global-scale infrastructure.</p></div></div>
-</div></div><div class="why-visual"><app-orbit-graphic/><div class="stat-chip chip-top"><strong>10B+</strong><span>Ad Impressions</span></div><div class="stat-chip chip-bottom"><strong>98%</strong><span>Retention Rate</span></div></div></div></section>
-<app-cta-section heading="Ready to Accelerate Your Digital Growth?" paragraph="Join 500+ businesses already growing with AdexOrbit's AI-powered marketing platform." button="Start Your Journey" secondary="View Case Studies" [showStats]="true" />
+
+<section class="section intro-section" id="intro" appReveal>
+  <div class="container intro-grid">
+    <span class="eyebrow">A MORE CONNECTED JOURNEY</span>
+    <div>
+      <h2>Advertising should move as one connected journey.</h2>
+      <p>Digital advertising often involves separate tools, partners and processes for media access, creative production and campaign execution. AdExOrbit is working to bring these pieces into a more connected experience.</p>
+      <p>We are building an ecosystem around programmatic advertising—starting with an in-house exchange that connects DSP and SSP partners, and expanding toward creative and campaign tools designed to help businesses take an idea closer to its audience.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="platform" appReveal>
+  <div class="container">
+    <div class="platform-intro">
+      <span class="eyebrow">THE PLATFORM</span>
+      <h2 class="section-heading">A connected foundation for programmatic advertising</h2>
+      <p class="section-lead">At the centre of AdExOrbit is our in-house advertising exchange, designed to connect demand-side and supply-side partners within the programmatic ecosystem. It provides the foundation for a more integrated approach to digital ad distribution.</p>
+    </div>
+    <div class="card-grid three">
+      <article class="glass platform-card">
+        <app-status-badge status="live" />
+        <h3>In-house Ad Exchange</h3>
+        <p>A central connection point for DSP and SSP partners. Our exchange is the active foundation of the AdExOrbit ecosystem, bringing demand and publisher-side supply into a connected advertising environment.</p>
+      </article>
+      <article class="glass platform-card">
+        <app-status-badge status="in-development" />
+        <h3>Dynamic Creative Engine</h3>
+        <p>We are developing a creative workflow that aims to help advertisers shape campaign assets for different digital placements. The planned experience includes selecting a destination such as mobile or web, choosing a format such as a banner, carousel or popup, and previewing how the creative is intended to appear.</p>
+        <a class="text-link" routerLink="/creative-engine">Learn more <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="glass platform-card">
+        <app-status-badge status="in-development" />
+        <h3>Integrated Email Campaigns</h3>
+        <p>We plan to extend the creative workflow into email campaigns, allowing users to prepare an email creative, preview the message and upload an opted-in contact list for campaign distribution. Delivery controls, consent and compliance will be central to this workflow.</p>
+        <a class="text-link" routerLink="/future">See the roadmap <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how-it-works" appReveal>
+  <div class="container">
+    <span class="eyebrow">THE JOURNEY</span>
+    <h2 class="section-heading">How the ecosystem is designed to work</h2>
+    <ol class="timeline glass">
+      @for (step of steps; track step.title; let i = $index) {
+        <li>
+          <span class="step-number">{{ (i + 1).toString().padStart(2, '0') }}</span>
+          <div><h3>{{ step.title }}</h3><p>{{ step.text }}</p></div>
+        </li>
+      }
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="why" appReveal>
+  <div class="container">
+    <span class="eyebrow">WHY ADEXORBIT</span>
+    <h2 class="section-heading">One vision. Connected advertising capabilities.</h2>
+    <div class="card-grid four">
+      @for (item of reasons; track item.title) {
+        <article class="glass reason-card"><span class="card-mark" aria-hidden="true">○</span><h3>{{ item.title }}</h3><p>{{ item.text }}</p></article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section audience-section" id="audiences" appReveal>
+  <div class="container">
+    <span class="eyebrow">WHO WE BUILD FOR</span>
+    <h2 class="section-heading">For brands, agencies and publishers</h2>
+    <p class="section-lead">Whether you are promoting a product, growing a service, planning a campaign or exploring advertising inventory partnerships, AdExOrbit is building technology to support a more connected digital advertising journey.</p>
+    <div class="card-grid three">
+      <article class="glass audience-card"><h3>For advertisers and brands</h3><p>Bring your campaign objective and explore the right programmatic path.</p><a class="text-link" routerLink="/" fragment="contact">Discuss a campaign <span aria-hidden="true">→</span></a></article>
+      <article class="glass audience-card"><h3>For agencies and media teams</h3><p>Explore an exchange-led technology partner and a developing suite of campaign tools.</p><a class="text-link" routerLink="/" fragment="contact">Talk with our team <span aria-hidden="true">→</span></a></article>
+      <article class="glass audience-card"><h3>For publishers and supply partners</h3><p>Connect with us to discuss inventory and integration opportunities.</p><a class="text-link" routerLink="/" fragment="contact" [queryParams]="{role: 'Publisher'}">Discuss a partnership <span aria-hidden="true">→</span></a></article>
+    </div>
+  </div>
+</section>
+
+<section class="section about-section" id="about" appReveal>
+  <div class="container">
+    <span class="eyebrow">ABOUT ADEXORBIT</span>
+    <div class="about-copy">
+      <h2>Building a more connected advertising experience</h2>
+      <p>AdExOrbit was founded around a simple belief: advertising technology should help ideas travel further, without making the journey unnecessarily complicated.</p>
+      <p>A business may have a strong product, a compelling offer or a new service to introduce. Turning that idea into an effective digital campaign can involve multiple platforms, creative formats, media partners and delivery workflows. We see an opportunity to bring more of that journey together.</p>
+      <p>Our starting point is programmatic advertising infrastructure. Through our in-house exchange, we connect DSP and SSP partners. From that foundation, we are developing creative and campaign tools intended to make it easier to prepare advertising experiences for different digital environments.</p>
+      <p>We are not positioning AdExOrbit as just another campaign-management agency. We are building an advertising technology ecosystem—one that can support the journey from campaign concept toward creative preparation and distribution.</p>
+    </div>
+    <div class="card-grid three mission-grid">
+      <article class="glass"><h3>Our mission</h3><p>To make digital advertising more connected by bringing programmatic infrastructure and practical campaign tools into one evolving ecosystem.</p></article>
+      <article class="glass"><h3>Our vision</h3><p>To build an accessible, integrated advertising platform that helps businesses take their ideas to relevant audiences across an expanding range of digital channels.</p></article>
+      <article class="glass"><h3>The journey</h3><p>We are taking a focused, step-by-step approach: establish the exchange foundation, expand the creative workflow, introduce integrated email campaign capabilities and continue building toward AI-assisted, mobile-first creative tools.</p></article>
+    </div>
+    <p class="about-cta">Have an advertising objective or a partnership idea? Let's talk. <a class="text-link" routerLink="/" fragment="contact">Let's Talk <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section class="section closing-section" id="cta" appReveal>
+  <div class="container closing-panel glass">
+    <span class="eyebrow">YOUR NEXT STEP</span>
+    <h2>Your next campaign starts with an idea.</h2>
+    <p>Tell us what you want to promote, who you want to reach and where you want to show up. Let's explore how AdExOrbit can help move your advertising forward.</p>
+    <a class="primary-btn" routerLink="/" fragment="contact">Start a Conversation <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="section contact-section" id="contact" appReveal>
+  <div class="container">
+    <span class="eyebrow">CONTACT</span>
+    <h2 class="section-heading">Let's put your next advertising idea in motion.</h2>
+    <p class="section-lead">Have a product to promote, a campaign to plan or an advertising technology partnership to explore? Tell us what you're working toward. Our team will help you understand the relevant AdExOrbit capabilities and the next steps.</p>
+    <div class="contact-grid">
+      <div class="contact-aside">
+        @for (item of contactTypes; track item.title) {
+          <article class="glass contact-card"><h3>{{ item.title }}</h3><p>{{ item.text }}</p></article>
+        }
+        <p class="contact-email">Prefer email? <a href="mailto:support@adexorbit.com">support@adexorbit.com</a></p>
+      </div>
+      @if (success()) {
+        <div class="glass form-card success-panel" role="status" tabindex="-1">
+          <span class="success-mark" aria-hidden="true">✓</span>
+          <h3>Thank you for reaching out.</h3>
+          <p>Your enquiry has been received. The AdExOrbit team will review your message and get back to you.</p>
+        </div>
+      } @else {
+        <form class="glass form-card" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+          <h3>Send an enquiry</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="contact-name">Name <span>(required)</span></label>
+              <input id="contact-name" formControlName="name" autocomplete="name" [attr.aria-invalid]="form.controls.name.touched && form.controls.name.invalid" [attr.aria-describedby]="form.controls.name.touched && form.controls.name.invalid ? 'name-error' : null">
+              @if (form.controls.name.touched && form.controls.name.invalid) { <small id="name-error" class="field-error">Enter your name (at least 2 characters).</small> }
+            </div>
+            <div class="field">
+              <label for="contact-email">Work email <span>(required)</span></label>
+              <input id="contact-email" formControlName="email" type="email" autocomplete="email" [attr.aria-invalid]="form.controls.email.touched && form.controls.email.invalid" [attr.aria-describedby]="form.controls.email.touched && form.controls.email.invalid ? 'email-error' : null">
+              @if (form.controls.email.touched && form.controls.email.invalid) { <small id="email-error" class="field-error">Enter a valid email address.</small> }
+            </div>
+            <div class="field">
+              <label for="contact-company">Company <span>(optional)</span></label>
+              <input id="contact-company" formControlName="company" autocomplete="organization" maxlength="120">
+            </div>
+            <div class="field">
+              <label for="contact-role">I am an <span>(required)</span></label>
+              <select id="contact-role" formControlName="role" [attr.aria-invalid]="form.controls.role.touched && form.controls.role.invalid" [attr.aria-describedby]="form.controls.role.touched && form.controls.role.invalid ? 'role-error' : null">
+                <option value="">Select one</option>
+                @for (role of roles; track role) { <option [value]="role">{{ role }}</option> }
+              </select>
+              @if (form.controls.role.touched && form.controls.role.invalid) { <small id="role-error" class="field-error">Choose the option that best describes you.</small> }
+            </div>
+            <div class="field full">
+              <label for="contact-topic">What would you like to discuss? <span>(optional)</span></label>
+              <input id="contact-topic" formControlName="topic" maxlength="160">
+            </div>
+            <div class="field full">
+              <label for="contact-message">Message <span>(required)</span></label>
+              <textarea id="contact-message" formControlName="message" rows="5" maxlength="2000" [attr.aria-invalid]="form.controls.message.touched && form.controls.message.invalid" [attr.aria-describedby]="form.controls.message.touched && form.controls.message.invalid ? 'message-error' : null"></textarea>
+              @if (form.controls.message.touched && form.controls.message.invalid) { <small id="message-error" class="field-error">Enter a message between 10 and 2,000 characters.</small> }
+            </div>
+            <div class="honeypot" aria-hidden="true"><label for="contact-website">Leave this field empty</label><input id="contact-website" formControlName="website" tabindex="-1" autocomplete="off"></div>
+            <div class="field full consent-field">
+              <label class="checkbox-label" for="contact-consent">
+                <input id="contact-consent" type="checkbox" formControlName="consent" [attr.aria-invalid]="form.controls.consent.touched && form.controls.consent.invalid" [attr.aria-describedby]="form.controls.consent.touched && form.controls.consent.invalid ? 'consent-error' : null">
+                <span>I agree to be contacted about my enquiry. <span>(required)</span></span>
+              </label>
+              @if (form.controls.consent.touched && form.controls.consent.invalid) { <small id="consent-error" class="field-error">Consent is required to send your enquiry.</small> }
+            </div>
+          </div>
+          @if (submitError()) { <p class="submit-error" role="alert">{{ submitError() }} <a href="mailto:support@adexorbit.com">Email us</a>.</p> }
+          <button class="primary-btn submit-btn" type="submit" [disabled]="submitting()">{{ submitting() ? 'Sending…' : 'Send Enquiry' }} <span aria-hidden="true">→</span></button>
+        </form>
+      }
+    </div>
+  </div>
+</section>

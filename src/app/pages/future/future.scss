@@ -1,0 +1,22 @@
+:host { display: block; }
+.page-hero h1 { max-width: 820px; margin: 16px 0 20px; }
+.hero-copy { max-width: 68ch; margin-top: 14px; color: var(--text-1); }
+.roadmap-note { max-width: 900px; margin-top: 28px; padding: 18px 20px; color: var(--text-1); }
+.roadmap-note strong { color: var(--text-0); }
+.section-heading { max-width: 850px; margin: 12px 0 34px; }
+.roadmap { position: relative; display: grid; gap: 20px; max-width: 940px; margin: 0 auto; padding: 0 0 0 60px; list-style: none; }
+.roadmap::before { position: absolute; top: 24px; bottom: 24px; left: 20px; width: 1px; background: linear-gradient(transparent,var(--line-strong) 8%,var(--line-strong) 92%,transparent); content: ""; }
+.roadmap-item { position: relative; }
+.orbit-node { position: absolute; top: 22px; left: -60px; z-index: 1; width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid var(--line-strong); border-radius: 50%; background: #070707; font-size: .85rem; }
+.roadmap-card { padding: clamp(22px,4vw,32px); }
+.roadmap-card h3 { margin: 16px 0 10px; }
+.roadmap-card p { max-width: 72ch; color: var(--text-1); }
+.roadmap-card .text-link { margin-top: 14px; }
+.closing-panel { padding: clamp(26px,5vw,52px); }
+.closing-panel h2 { max-width: 800px; margin: 14px 0; }
+.closing-panel p { max-width: 68ch; margin-bottom: 22px; color: var(--text-1); }
+@media (max-width: 520px) {
+  .roadmap { padding-left: 46px; }
+  .roadmap::before { left: 15px; }
+  .orbit-node { left: -46px; width: 32px; height: 32px; }
+}

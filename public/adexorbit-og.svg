@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">AdExOrbit — From Creative Ideas to Global Advertising</title>
+  <desc id="description">A black and white orbit design for AdExOrbit.</desc>
+  <defs>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#fff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <path fill="#050505" d="M0 0h1200v630H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v630H0z"/>
+  <ellipse cx="865" cy="315" rx="430" ry="330" fill="url(#glow)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".34">
+    <ellipse cx="875" cy="316" rx="220" ry="116"/>
+    <ellipse cx="875" cy="316" rx="158" ry="182" transform="rotate(58 875 316)"/>
+    <ellipse cx="875" cy="316" rx="106" ry="218" transform="rotate(-58 875 316)"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="875" cy="316" r="13"/>
+    <circle cx="1095" cy="316" r="6"/>
+    <circle cx="769" cy="130" r="5"/>
+    <circle cx="742" cy="454" r="5"/>
+  </g>
+  <text x="88" y="126" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="5">ADEXORBIT</text>
+  <text x="88" y="284" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="600" letter-spacing="-2">From Creative Ideas</text>
+  <text x="88" y="356" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="600" letter-spacing="-2">to Global Advertising.</text>
+  <text x="90" y="410" fill="#fff" fill-opacity=".64" font-family="Inter, Arial, sans-serif" font-size="22">One connected ecosystem. Every advertising possibility.</text>
+</svg>

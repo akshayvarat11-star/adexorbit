@@ -1,14 +1,20 @@
-<header class="topbar">
-  <nav class="nav container" aria-label="Main navigation">
-    <a class="brand" routerLink="/" aria-label="AdexOrbit home">
-      <img class="brand-logo" src="/adexorbit/png/adexorbit_wordmark_white_4000w.png" alt="AdexOrbit" />
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar" [class.scrolled]="scrolled()">
+  <nav class="nav container" aria-label="Primary">
+    <a class="brand" routerLink="/" aria-label="AdExOrbit home" (click)="closeMenu()">
+      <img class="brand-logo" src="/adexorbit/svg/adexorbit_wordmark_white.svg" alt="AdExOrbit" width="190" height="48" />
     </a>
-    <button class="menu-toggle" type="button" aria-label="Toggle navigation" [attr.aria-expanded]="mobileOpen" (click)="mobileOpen = !mobileOpen"><span></span><span></span><span></span></button>
-    <div class="nav-links" [class.open]="mobileOpen">
-      @for (item of navItems; track item.route) {
-        <a [routerLink]="item.route" routerLinkActive="active" [routerLinkActiveOptions]="{exact: item.route === '/'}" (click)="mobileOpen=false">{{ item.label }}</a>
+    <button #menuButton class="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="primary-navigation"
+      [attr.aria-expanded]="mobileOpen()" (click)="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+    <div id="primary-navigation" class="nav-links" [class.open]="mobileOpen()" (keydown)="onMenuKeydown($event)">
+      @for (item of navItems; track item.label) {
+        <a [routerLink]="item.route" [fragment]="item.fragment" [class.active]="activeLabel() === item.label"
+          [attr.aria-current]="activeLabel() === item.label ? 'page' : null" (click)="closeMenu()">{{ item.label }}</a>
       }
+      <a class="mobile-contact" routerLink="/" fragment="contact" (click)="closeMenu()">Discuss Your Campaign <span aria-hidden="true">→</span></a>
     </div>
-    <a class="nav-cta" routerLink="/contact">Get Started</a>
+    <a class="nav-cta" routerLink="/" fragment="contact">Discuss Your Campaign <span aria-hidden="true">→</span></a>
   </nav>
 </header>

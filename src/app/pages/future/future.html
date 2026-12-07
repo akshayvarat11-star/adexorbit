@@ -1,0 +1,38 @@
+<section class="section page-hero">
+  <div class="container">
+    <span class="eyebrow">THE NEXT PHASE OF ADVERTISING</span>
+    <h1>We're building beyond the exchange.</h1>
+    <p class="hero-copy">The future of advertising is not just about where an ad is placed. It is also about how quickly an idea becomes a creative, how naturally that creative fits its destination and how smoothly it moves toward the audience.</p>
+    <p class="hero-copy">AdExOrbit is expanding its exchange-led foundation into a broader advertising ecosystem. Here is what we're working toward.</p>
+    <div class="roadmap-note glass"><strong>Status note:</strong> The capabilities on this page describe our product roadmap and are not represented as currently launched services.</div>
+  </div>
+</section>
+
+<section class="section roadmap-section" appReveal>
+  <div class="container">
+    <span class="eyebrow">WHAT'S NEXT</span>
+    <h2 class="section-heading">A deliberate path, one capability at a time.</h2>
+    <ol class="roadmap">
+      @for (item of roadmap; track item.title; let i = $index) {
+        <li class="roadmap-item">
+          <span class="orbit-node" aria-hidden="true">{{ i + 1 }}</span>
+          <article class="glass roadmap-card">
+            <app-status-badge status="roadmap" />
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.text }}</p>
+            @if (item.link) { <a class="text-link" routerLink="/creative-engine">See the Creative Engine <span aria-hidden="true">→</span></a> }
+          </article>
+        </li>
+      }
+    </ol>
+  </div>
+</section>
+
+<section class="section closing" appReveal>
+  <div class="container glass closing-panel">
+    <span class="eyebrow">BUILD WHAT COMES NEXT</span>
+    <h2>The next orbit is being built now.</h2>
+    <p>We are building deliberately, one capability at a time. If you are a brand, agency, publisher or technology partner interested in shaping what comes next, we'd like to hear from you.</p>
+    <a class="primary-btn" routerLink="/" fragment="contact">Connect With Our Team <span aria-hidden="true">→</span></a>
+  </div>
+</section>

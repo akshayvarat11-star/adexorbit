@@ -1,7 +1,6 @@
-import { Component, OnDestroy, OnInit } from '@angular/core';
-import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
-import { Subscription } from 'rxjs';
-import { filter } from 'rxjs/operators';
+import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
+import { ViewportScroller } from '@angular/common';
 import { Header } from './core/layout/header/header';
 import { Footer } from './core/layout/footer/footer';
 
@@ -10,30 +9,13 @@ import { Footer } from './core/layout/footer/footer';
   standalone: true,
   imports: [RouterOutlet, Header, Footer],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush
 })
-export class App implements OnInit, OnDestroy {
-  private routerSubscription?: Subscription;
+export class App {
+  private readonly viewportScroller = inject(ViewportScroller);
 
-  constructor(private readonly router: Router) {}
-
-  ngOnInit(): void {
-    this.routerSubscription = this.router.events
-      .pipe(filter((event): event is NavigationEnd => event instanceof NavigationEnd))
-      .subscribe(() => {
-        window.setTimeout(() => {
-          const fragmentIndex = this.router.url.indexOf('#');
-          if (fragmentIndex >= 0) {
-            const fragment = this.router.url.slice(fragmentIndex + 1);
-            document.getElementById(fragment)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            return;
-          }
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-      });
-  }
-
-  ngOnDestroy(): void {
-    this.routerSubscription?.unsubscribe();
+  constructor() {
+    this.viewportScroller.setOffset([0, 80]);
   }
 }

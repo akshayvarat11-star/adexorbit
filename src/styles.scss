@@ -3,9 +3,9 @@
   font-family: Inter, Manrope, "Segoe UI", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --bg-0: #000;
-  --bg-1: #0a0a0a;
-  --bg-2: #111;
+  --bg-0: #000207;
+  --bg-1: #02060c;
+  --bg-2: #070d19;
   --text-0: #fff;
   --text-1: rgba(255, 255, 255, .78);
   --text-2: rgba(255, 255, 255, .58);
@@ -36,9 +36,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   padding-top: var(--header-h);
-  background:
-    radial-gradient(ellipse at 75% 4%, rgba(255,255,255,.075), transparent 34rem),
-    var(--bg-0);
+  background: var(--bg-0);
   color: var(--text-0);
   font: 400 16px/1.65 Inter, Manrope, "Segoe UI", sans-serif;
   overflow-x: hidden;

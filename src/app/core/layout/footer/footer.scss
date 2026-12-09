@@ -1,5 +1,5 @@
 :host { display: block; }
-.footer { border-top: 1px solid var(--line); background: rgba(0,0,0,.76); }
+.footer { border-top: 1px solid var(--line); background: var(--bg-0); }
 .footer-grid {
   display: grid;
   grid-template-columns: minmax(0,1.35fr) repeat(3,minmax(0,1fr));

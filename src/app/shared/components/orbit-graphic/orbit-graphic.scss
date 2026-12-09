@@ -115,24 +115,6 @@
   left: 137px;
   top: 231px;
 }
-.core {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: #ffffff;
-  transform: translate(-50%, -50%);
-  box-shadow: 0 0 36px 12px rgba(255, 255, 255, 0.5);
-  animation: pulse 3s ease-in-out infinite;
-}
-@keyframes pulse {
-  50% {
-    box-shadow: 0 0 46px 16px rgba(255, 255, 255, 0.62);
-    transform: translate(-50%, -50%) scale(1.08);
-  }
-}
 @keyframes orbit-turn {
   to { transform: rotate(360deg); }
 }
@@ -201,5 +183,5 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .orbit, .core { animation: none; }
+  .orbit { animation: none; }
 }

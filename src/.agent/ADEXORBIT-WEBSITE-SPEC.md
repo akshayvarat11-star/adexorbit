@@ -63,6 +63,12 @@
 | What's Next | `/future` |
 | Contact | `/#contact` |
 
+Footer content groups:
+- **Platform:** Ad Exchange (`/#platform`), Creative Engine (`/creative-engine`), Email Campaign Roadmap (`/future`), How It Works (`/#how-it-works`).
+- **Company:** About AdExOrbit (`/#about`), Who We Build For (`/#audiences`), What's Next (`/future`) and Contact (`/#contact`).
+- **Legal:** Privacy Policy, Terms of Use and Cookie Policy show concise tooltips on hover/focus and open centered dialogs on activation. Cookie Policy uses the cookie information from the Privacy Policy. This is the final footer column.
+- Include a short ecosystem summary, a contact CTA, `support@adexorbit.com` and a back-to-top link. Do not show status badges or operational-status copy in the footer.
+
 Router config requirements:
 - `anchorScrolling: 'enabled'`, `scrollPositionRestoration: 'enabled'`, and a scroll offset equal to the fixed header height.
 - Routes lazy-loaded with `loadComponent` for `/creative-engine` and `/future`.
@@ -76,7 +82,7 @@ These come from the strategy document's accuracy checklist. Violating them is a 
 
 1. Describe the exchange as **active** and as connecting **DSP and SSP partners**.
 2. Do **not** state that RTB is live. Do not add RTB claims beyond the copy given here.
-3. Creative Engine and email campaign features must always be visibly labelled **"In development"** (use the `StatusBadge` component, Section 9).
+3. Creative Engine and email campaign features must be clearly described as in development. On the homepage, communicate status in the card copy without status pills; dedicated feature and roadmap pages may use the `StatusBadge` component (Section 9).
 4. Never imply AI generation, automated device adaptation, bulk email delivery or global publisher distribution is currently available.
 5. Do not promise delivery to every publisher or global inventory access. It is an ambition, subject to integrations and availability.
 6. Do **not** invent customer logos, statistics, reach numbers, publisher names, performance guarantees or testimonials. No fake counters.
@@ -249,19 +255,23 @@ Rules:
 ### 6.2 Footer
 
 ```
-AdExOrbit
-Programmatic technology for a more connected advertising journey.
-From creative ideas to global advertising.
+AdExOrbit wordmark
+Curious about technology or AdTech? Have an idea, need a service, or want to discuss programmatic advertising?
+Talk to our team | support@adexorbit.com
 
-Home | About | Platform | Creative Engine | What's Next | Contact
+Platform | Company | Legal
 
-AdExOrbit's exchange is active. Creative and email campaign capabilities are in development.
-
-© 2026 AdExOrbit. All rights reserved.
-Privacy Policy | Terms of Use | Cookie Policy
+© 2026 AdExOrbit. All rights reserved. | Back to top
 ```
 
-- Legal links: render as links to `/privacy`, `/terms`, `/cookies` **only if** those pages exist. If not, render them as disabled-looking text with a `TODO` in `NOTES.md` (the source says "when ready"). Do not link to dead routes.
+- Privacy Policy, Terms of Use and Cookie Policy display their content in centered, scrollable dialogs. Hover/focus previews are concise tooltips; Cookie Policy reuses the supplied cookie information from the Privacy Policy.
+
+### 6.3 Cookie consent
+
+- Show a fixed, responsive bottom banner on the first visit with the message and actions `Necessary Only` and `Accept All`.
+- Persist the required/analytics/advertising choices in localStorage. Necessary-only consent keeps both optional categories disabled; Accept All enables them.
+- Do not load analytics or advertising scripts unless the saved preference allows that category. No such third-party scripts currently exist.
+- The Privacy Policy mention remains plain text until a policy page is available.
 - Use `new Date().getFullYear()` only if the owner wants it dynamic; default to the fixed text above.
 
 ---
@@ -283,13 +293,11 @@ Every section has a stable `id` for anchors: `hero`, `intro`, `platform`, `how-i
 ### 7.1 Hero (`#hero`)
 
 - Eyebrow: `THE NEXT ORBIT OF DIGITAL ADVERTISING`
-- **H1:** `From Creative Ideas to Global Advertising.`
+- **H1:** `From Creative Ideas to Global` followed by a typing rotation through `Possibilities.`, `Innovations.`, `Connections.`, `Experiences.`, `Solutions.`, `Impact.`, and `Growth.`
 - Body: "Your next big idea deserves more than a place on the drawing board. AdExOrbit is building a connected programmatic advertising ecosystem that brings advertising technology, creative workflows and campaign distribution closer together."
-- Body 2: "Connect with the right advertising infrastructure today—and explore the tools we're building to make tomorrow's campaigns simpler, smarter and more connected."
 - Primary CTA: `Talk to Our Team` → `/#contact`
 - Secondary CTA: `Explore Our Ecosystem` → `/#platform`
-- Status line (small, with a pulsing white dot): `Our advertising exchange is active. Creative and campaign tools are in development.`
-- Visual: `OrbitGraphic` (decorative SVG: concentric orbits, a central node, small orbiting nodes). Optional glass chips orbiting labelled *Advertisers, DSP, Exchange, SSP, Publishers* (labels only, no metrics).
+- Visual: `OrbitGraphic` (decorative SVG: concentric orbits, small orbiting nodes). Fixed labels place *Advertisers* and *DSP* on the right, *SSP* and *Publishers* on the left, and a softly glowing circular *Exchange* badge at the center.
 
 ### 7.2 Intro (`#intro`)
 
@@ -303,11 +311,11 @@ Every section has a stable `id` for anchors: `hero`, `intro`, `platform`, `how-i
 - Lead: "At the centre of AdExOrbit is our in-house advertising exchange, designed to connect demand-side and supply-side partners within the programmatic ecosystem. It provides the foundation for a more integrated approach to digital ad distribution."
 - Three `GlassCard`s:
 
-| Card | Badge | Text |
+| Card | Status treatment | Text |
 |---|---|---|
-| In-house Ad Exchange | `Live` | "A central connection point for DSP and SSP partners. Our exchange is the active foundation of the AdExOrbit ecosystem, bringing demand and publisher-side supply into a connected advertising environment." |
-| Dynamic Creative Engine | `In development` | "We are developing a creative workflow that aims to help advertisers shape campaign assets for different digital placements. The planned experience includes selecting a destination such as mobile or web, choosing a format such as a banner, carousel or popup, and previewing how the creative is intended to appear." Link: `Learn more →` `/creative-engine` |
-| Integrated Email Campaigns | `In development` | "We plan to extend the creative workflow into email campaigns, allowing users to prepare an email creative, preview the message and upload an opted-in contact list for campaign distribution. Delivery controls, consent and compliance will be central to this workflow." Link: `See the roadmap →` `/future` |
+| In-house Ad Exchange | No badge; active status is stated in the copy | "A central connection point for DSP and SSP partners. Our exchange is the active foundation of the AdExOrbit ecosystem, bringing demand and publisher-side supply into a connected advertising environment." |
+| Dynamic Creative Engine | No badge; development status is stated in the copy | "We are developing a creative workflow that aims to help advertisers shape campaign assets for different digital placements. The planned experience includes selecting a destination such as mobile or web, choosing a format such as a banner, carousel or popup, and previewing how the creative is intended to appear." Link: `Learn more →` `/creative-engine` |
+| Integrated Email Campaigns | No badge; development status is stated in the copy | "We plan to extend the creative workflow into email campaigns, allowing users to prepare an email creative, preview the message and upload an opted-in contact list for campaign distribution. Delivery controls, consent and compliance will be central to this workflow." Link: `See the roadmap →` `/future` |
 
 ### 7.4 How it works (`#how-it-works`)
 
@@ -323,7 +331,7 @@ Every section has a stable `id` for anchors: `hero`, `intro`, `platform`, `how-i
 ### 7.5 Why AdExOrbit (`#why`)
 
 - **H2:** `One vision. Connected advertising capabilities.`
-- Four glass cards:
+- Four compact glass flip cards: show an icon and title in one row on the front; reveal each description on hover or keyboard focus:
   1. **An exchange-led foundation:** a programmatic exchange connecting DSP and SSP partners.
   2. **A broader product vision:** creative production and campaign workflows are being developed alongside the exchange.
   3. **A joined-up journey:** reduce the distance between the idea, the creative and the intended distribution channel.
@@ -343,13 +351,12 @@ Every section has a stable `id` for anchors: `hero`, `intro`, `platform`, `how-i
 - Eyebrow: `ABOUT ADEXORBIT`
 - **H2:** `Building a more connected advertising experience`
 - P1: "AdExOrbit was founded around a simple belief: advertising technology should help ideas travel further, without making the journey unnecessarily complicated."
-- P2: "A business may have a strong product, a compelling offer or a new service to introduce. Turning that idea into an effective digital campaign can involve multiple platforms, creative formats, media partners and delivery workflows. We see an opportunity to bring more of that journey together."
-- P3: "Our starting point is programmatic advertising infrastructure. Through our in-house exchange, we connect DSP and SSP partners. From that foundation, we are developing creative and campaign tools intended to make it easier to prepare advertising experiences for different digital environments."
-- P4: "We are not positioning AdExOrbit as just another campaign-management agency. We are building an advertising technology ecosystem—one that can support the journey from campaign concept toward creative preparation and distribution."
+- P2: "We are not positioning AdExOrbit as just another campaign-management agency. We are building an advertising technology ecosystem—one that can support the journey from campaign concept toward creative preparation and distribution with results."
+- Both paragraphs span the full width of the About copy area.
 - Three glass cards:
   - **Our mission:** "To make digital advertising more connected by bringing programmatic infrastructure and practical campaign tools into one evolving ecosystem."
   - **Our vision:** "To build an accessible, integrated advertising platform that helps businesses take their ideas to relevant audiences across an expanding range of digital channels."
-  - **The journey:** "We are taking a focused, step-by-step approach: establish the exchange foundation, expand the creative workflow, introduce integrated email campaign capabilities and continue building toward AI-assisted, mobile-first creative tools."
+  - **The journey:** "We are building a complete advertising ecosystem, starting with our in-house ad exchange and expanding into creative solutions, email marketing and AI-powered advertising tools."
 - About CTA: "Have an advertising objective or a partnership idea? Let's talk." → button `Let's Talk` → `/#contact`
 
 ### 7.8 Closing CTA band (`#cta`)
@@ -579,6 +586,7 @@ Call it from each page component (or a route `resolve`/title strategy) using the
 ## 14. ANALYTICS, COOKIES AND COMPLIANCE
 
 - No analytics, tracking pixels or third-party scripts unless already present and approved. If analytics exists, load it only after consent and document it.
+- The cookie consent service stores category preferences; future analytics/advertising integrations must check the corresponding consent flags before loading.
 - Do not collect personal data (the contact form) without the consent checkbox and a Privacy Policy link as soon as that page exists.
 - Email-marketing compliance (permission-based list upload, sender authentication, unsubscribe, suppression lists) is a **product** requirement for the future Emailer. Do not build any email-sending UI on this website.
 

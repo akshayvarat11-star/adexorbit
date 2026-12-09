@@ -2,21 +2,35 @@ import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/cor
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, RouterLink } from '@angular/router';
+import { interval } from 'rxjs';
 import { ContactService, ContactSubmission } from '../../data/contact.service';
 import { SeoService } from '../../core/seo.service';
 import { OrbitGraphic } from '../../shared/components/orbit-graphic/orbit-graphic';
-import { StatusBadge } from '../../shared/components/status-badge/status-badge';
 import { RevealDirective } from '../../shared/directives/reveal.directive';
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [ReactiveFormsModule, RouterLink, OrbitGraphic, StatusBadge, RevealDirective],
+  imports: [ReactiveFormsModule, RouterLink, OrbitGraphic, RevealDirective],
   templateUrl: './home.html',
   styleUrl: './home.scss',
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class Home {
+  private readonly heroWords = [
+    'Possibilities.',
+    'Innovations.',
+    'Connections.',
+    'Experiences.',
+    'Solutions.',
+    'Impact.',
+    'Growth.'
+  ];
+  readonly heroWord = signal(this.heroWords[0]);
+  private heroWordIndex = 0;
+  private heroCharacterIndex = this.heroWords[0].length;
+  private deletingHeroWord = false;
+  private heroPauseTicks = 20;
   private readonly fb = inject(FormBuilder).nonNullable;
   private readonly contact = inject(ContactService);
   private readonly route = inject(ActivatedRoute);
@@ -52,9 +66,12 @@ export class Home {
   ];
 
   readonly contactTypes = [
-    { title: 'For advertisers', text: 'Tell us about your product, audience and campaign objective.' },
-    { title: 'For publishers and SSP partners', text: 'Share your inventory or integration opportunity.' },
-    { title: 'For DSP and technology partners', text: "Let's explore how our platforms can connect." }
+    { title: 'For Brand & Advertisers', text: 'Tell us about your product, audience and campaign objective.' },
+    { title: 'For Publishers and SSP partners', text: 'Share your inventory or integration opportunity.' },
+    { title: 'For DSP and technology partners', text: "Let's explore how our platforms can connect." },
+    { title: 'For Businesses owners', text: "Grow your business with smart advertising and digital solutions." },
+    { title: 'For startups and entrepreneurs', text: "Turn your ideas into reality with the right digital solutions." },
+    { title: 'For website and app development', text: "Build powerful websites and apps tailored to your business." }
   ];
 
   constructor() {
@@ -68,6 +85,36 @@ export class Home {
       const role = params.get('role');
       if (role && this.roles.includes(role)) this.form.controls.role.setValue(role);
     });
+
+    if (typeof window !== 'undefined' && typeof window.matchMedia === 'function' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      interval(65).pipe(takeUntilDestroyed()).subscribe(() => this.animateHeroWord());
+    }
+  }
+
+  private animateHeroWord(): void {
+    if (this.heroPauseTicks > 0) {
+      this.heroPauseTicks--;
+      return;
+    }
+
+    const word = this.heroWords[this.heroWordIndex];
+    if (!this.deletingHeroWord) {
+      this.heroCharacterIndex = Math.min(this.heroCharacterIndex + 1, word.length);
+      this.heroWord.set(word.slice(0, this.heroCharacterIndex));
+      if (this.heroCharacterIndex === word.length) {
+        this.deletingHeroWord = true;
+        this.heroPauseTicks = 20;
+      }
+      return;
+    }
+
+    this.heroCharacterIndex = Math.max(0, this.heroCharacterIndex - 2);
+    this.heroWord.set(word.slice(0, this.heroCharacterIndex));
+    if (this.heroCharacterIndex === 0) {
+      this.deletingHeroWord = false;
+      this.heroWordIndex = (this.heroWordIndex + 1) % this.heroWords.length;
+      this.heroPauseTicks = 3;
+    }
   }
 
   submit(): void {

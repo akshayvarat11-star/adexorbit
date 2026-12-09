@@ -4,26 +4,165 @@
       <a class="brand" routerLink="/" aria-label="AdExOrbit home">
         <img src="/adexorbit/svg/adexorbit_wordmark_white.svg" alt="AdExOrbit" width="172" height="44" />
       </a>
-      <p>Programmatic technology for a more connected advertising journey.</p>
-      <p class="tagline">From creative ideas to global advertising.</p>
+      <p>Curious about technology or AdTech? Have an idea, need a service, or want to discuss programmatic advertising?</p>
+      <a class="footer-cta" routerLink="/" fragment="contact">Talk to our team <span aria-hidden="true">→</span></a>
+      <p class="footer-email"><a href="mailto:support@adexorbit.com">support@adexorbit.com</a></p>
     </div>
-    <nav class="footer-nav" aria-label="Footer navigation">
-      <a routerLink="/">Home</a>
-      <a routerLink="/" fragment="about">About</a>
-      <a routerLink="/" fragment="platform">Platform</a>
-      <a routerLink="/creative-engine">Creative Engine</a>
-      <a routerLink="/future">What's Next</a>
-      <a routerLink="/" fragment="contact">Contact</a>
+
+    <nav class="footer-nav" aria-label="Platform">
+      <h2>Platform</h2>
+      <ul>
+        <li><a routerLink="/" fragment="platform">Ad Exchange</a></li>
+        <li><a routerLink="/creative-engine">Creative Engine</a></li>
+        <li><a routerLink="/future">Email Campaign Roadmap</a></li>
+        <li><a routerLink="/" fragment="how-it-works">How It Works</a></li>
+      </ul>
     </nav>
-    <div class="footer-note">
-      <div class="status-group"><app-status-badge status="live" /><app-status-badge status="in-development" /></div>
-      <p>AdExOrbit's exchange is active. Creative and email campaign capabilities are in development.</p>
-    </div>
+
+    <nav class="footer-nav" aria-label="Company">
+      <h2>Company</h2>
+      <ul>
+        <li><a routerLink="/" fragment="about">About AdExOrbit</a></li>
+        <li><a routerLink="/" fragment="audiences">Who We Build For</a></li>
+        <li><a routerLink="/future">What's Next</a></li>
+        <li><a routerLink="/" fragment="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="footer-legal-column" aria-labelledby="footer-legal-heading">
+      <h2 id="footer-legal-heading">Legal</h2>
+      <div class="footer-legal-list">
+        <div class="footer-legal-entry">
+          <button class="footer-legal-trigger" type="button" aria-haspopup="dialog" aria-controls="legal-document-dialog" aria-describedby="privacy-policy-tooltip" [attr.aria-expanded]="activeLegal() === 'privacy'" (click)="openLegal('privacy')">Privacy Policy</button>
+          <span id="privacy-policy-tooltip" class="footer-legal-tooltip" role="tooltip">How AdExOrbit collects, uses and protects personal information.</span>
+        </div>
+        <div class="footer-legal-entry">
+          <button class="footer-legal-trigger" type="button" aria-haspopup="dialog" aria-controls="legal-document-dialog" aria-describedby="terms-of-use-tooltip" [attr.aria-expanded]="activeLegal() === 'terms'" (click)="openLegal('terms')">Terms of Use</button>
+          <span id="terms-of-use-tooltip" class="footer-legal-tooltip" role="tooltip">The terms that apply when using AdExOrbit's website and services.</span>
+        </div>
+        <div class="footer-legal-entry">
+          <button class="footer-legal-trigger" type="button" aria-haspopup="dialog" aria-controls="legal-document-dialog" aria-describedby="cookie-policy-tooltip" [attr.aria-expanded]="activeLegal() === 'cookies'" (click)="openLegal('cookies')">Cookie Policy</button>
+          <span id="cookie-policy-tooltip" class="footer-legal-tooltip" role="tooltip">How the site uses cookies and how to manage your preferences.</span>
+        </div>
+      </div>
+    </section>
   </div>
+
   <div class="container bottom-bar">
     <span>© 2026 AdExOrbit. All rights reserved.</span>
-    <div class="legal" aria-label="Legal pages not yet available">
-      <span>Privacy Policy</span><span>Terms of Use</span><span>Cookie Policy</span>
-    </div>
+    <a routerLink="/" fragment="hero">Back to top ↑</a>
   </div>
 </footer>
+
+<dialog
+  #legalDialog
+  id="legal-document-dialog"
+  class="legal-modal"
+  [attr.aria-labelledby]="activeLegal() === 'privacy' ? 'privacy-policy-title' : activeLegal() === 'terms' ? 'terms-of-use-title' : 'cookie-policy-title'"
+  (close)="onLegalDialogClose()"
+  (click)="onLegalDialogClick($event)"
+>
+  <div class="legal-modal__header">
+    @if (activeLegal() === 'privacy') {
+      <h2 id="privacy-policy-title">Privacy Policy</h2>
+    } @else if (activeLegal() === 'terms') {
+      <h2 id="terms-of-use-title">Terms and Conditions</h2>
+    } @else {
+      <h2 id="cookie-policy-title">Cookie Policy</h2>
+    }
+    <button class="legal-modal__close" type="button" autofocus (click)="closeLegal()" aria-label="Close legal document">Close</button>
+  </div>
+
+  @if (activeLegal() === 'privacy') {
+    <div class="legal-modal__content">
+      <p class="legal-updated"><strong>Last Updated: December 9, 2026</strong></p>
+      <p>AdExOrbit is committed to protecting your privacy. This Privacy Policy outlines how personal information is collected, used, stored and protected when you access our website or services.</p>
+
+      <h3>1. Information We Collect</h3>
+      <p>We may collect your name, email address, phone number, company details, IP address, browser information and website usage data when you interact with our website or services.</p>
+
+      <h3>2. How We Use Your Information</h3>
+      <p>We use your information to:</p>
+      <ul>
+        <li>Provide and improve our services.</li>
+        <li>Respond to enquiries and business requests.</li>
+        <li>Support advertising and technology partnerships.</li>
+        <li>Understand website performance.</li>
+        <li>Share relevant service updates.</li>
+        <li>Meet legal requirements.</li>
+      </ul>
+
+      <h3>3. Cookies</h3>
+      <p>We use cookies to improve your browsing experience, analyse website traffic and support advertising activities. You can manage your cookie preferences through our consent banner or browser settings.</p>
+
+      <h3>4. Information Sharing</h3>
+      <p>We do not sell your personal information. We may share relevant data with trusted service providers, technology partners or authorities when required for business operations or legal compliance.</p>
+
+      <h3>5. Data Security and Retention</h3>
+      <p>We use reasonable security measures to protect your information and retain it only as long as necessary for business and legal purposes.</p>
+
+      <h3>6. Third-Party Services</h3>
+      <p>Our website may link to third-party platforms and services. Their privacy practices are governed by their own policies.</p>
+
+      <h3>7. Your Rights</h3>
+      <p>Depending on applicable laws, you may request access, correction or deletion of your personal information, or withdraw your consent.</p>
+
+      <h3>8. Policy Updates</h3>
+      <p>We may update this policy as our services and business requirements evolve. Changes will be published on this page.</p>
+
+      <h3>9. Contact Us</h3>
+      <p>For privacy-related questions, contact us:</p>
+      <p><strong>Email:</strong> <a href="mailto:support@adexorbit.com">support@adexorbit.com</a></p>
+      <p><strong>Website:</strong> <a href="https://www.adexorbit.com" target="_blank" rel="noopener noreferrer">https://www.adexorbit.com</a></p>
+    </div>
+  } @else if (activeLegal() === 'terms') {
+    <div class="legal-modal__content">
+      <p class="legal-updated"><strong>Last Updated: December 9, 2026</strong></p>
+      <p>Welcome to AdExOrbit. By accessing our website or using our services, you agree to the following Terms and Conditions.</p>
+
+      <h3>1. Our Services</h3>
+      <p>AdExOrbit provides programmatic advertising technology and digital solutions, including advertising exchange capabilities connecting DSP and SSP partners.</p>
+      <p>Creative Engine, AI-powered tools, mobile applications and email marketing capabilities are under development and may not currently be available.</p>
+
+      <h3>2. Acceptable Use</h3>
+      <p>You agree to use our website and services lawfully. You must not misuse our platform, distribute harmful or misleading content, or interfere with our systems.</p>
+
+      <h3>3. Advertising and Campaigns</h3>
+      <p>Advertising delivery depends on available integrations, publisher inventory, partner platforms and campaign requirements. We do not guarantee specific impressions, clicks, conversions or business results.</p>
+
+      <h3>4. User Responsibilities</h3>
+      <p>You are responsible for providing accurate information, ensuring your advertising content is lawful and obtaining necessary permissions for any materials or contact lists you provide.</p>
+
+      <h3>5. Intellectual Property</h3>
+      <p>AdExOrbit's branding, website content, designs and platform technology are protected by applicable intellectual property laws. They cannot be copied or commercially used without permission.</p>
+
+      <h3>6. Third-Party Services</h3>
+      <p>Our platform may connect with external advertising networks, publishers and technology providers. Their services are subject to their own terms and policies.</p>
+
+      <h3>7. Service Availability</h3>
+      <p>We may update, modify or temporarily suspend services for maintenance, improvements or technical reasons. Continuous availability is not guaranteed.</p>
+
+      <h3>8. Limitation of Liability</h3>
+      <p>AdExOrbit is not responsible for indirect losses, third-party service interruptions or advertising performance outcomes, to the extent permitted by applicable law.</p>
+
+      <h3>9. Privacy</h3>
+      <p>Your use of our website is also subject to our Privacy Policy, which explains how we handle your information.</p>
+
+      <h3>10. Changes to Terms</h3>
+      <p>We may update these Terms as our services evolve. Updated versions will be published on this page.</p>
+
+      <h3>11. Governing Law</h3>
+      <p>These Terms are subject to the applicable laws of the jurisdiction in which AdExOrbit's operating legal entity is registered.</p>
+
+      <h3>12. Contact Us</h3>
+      <p>For questions or assistance, contact us:</p>
+      <p><strong>Email:</strong> <a href="mailto:support@adexorbit.com">support@adexorbit.com</a></p>
+      <p><strong>Website:</strong> <a href="https://www.adexorbit.com" target="_blank" rel="noopener noreferrer">https://www.adexorbit.com</a></p>
+    </div>
+  } @else {
+    <div class="legal-modal__content">
+      <p class="legal-updated"><strong>Last Updated: December 9, 2026</strong></p>
+      <p>We use cookies to improve your browsing experience, analyse website traffic and support advertising activities. You can manage your cookie preferences through our consent banner or browser settings.</p>
+    </div>
+  }
+</dialog>

@@ -1,0 +1,16 @@
+@if (consent.shouldShowBanner()) {
+  <aside class="cookie-banner" role="region" aria-label="Cookie consent">
+    <div class="cookie-banner__inner">
+      <div class="cookie-banner__message">
+        <p>We use cookies to improve your experience, analyse site usage, and deliver personalised advertising. See our Privacy Policy.</p>
+        @if (consent.persistenceError()) {
+          <p class="cookie-banner__error" role="alert">{{ consent.persistenceError() }}</p>
+        }
+      </div>
+      <div class="cookie-banner__actions">
+        <button class="cookie-button cookie-button--secondary" type="button" (click)="consent.necessaryOnly()">Necessary Only</button>
+        <button class="cookie-button cookie-button--primary" type="button" (click)="consent.acceptAll()">Accept All</button>
+      </div>
+    </div>
+  </aside>
+}

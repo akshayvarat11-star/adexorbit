@@ -38,10 +38,7 @@ body {
   padding-top: var(--header-h);
   background:
     radial-gradient(ellipse at 75% 4%, rgba(255,255,255,.075), transparent 34rem),
-    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px),
     var(--bg-0);
-  background-size: auto, 72px 72px, 72px 72px, auto;
   color: var(--text-0);
   font: 400 16px/1.65 Inter, Manrope, "Segoe UI", sans-serif;
   overflow-x: hidden;
@@ -53,8 +50,8 @@ a { color: inherit; }
 img, svg { max-width: 100%; }
 h1, h2, h3, p { margin: 0; }
 h1, h2, h3 { line-height: 1.15; letter-spacing: -.035em; }
-h1 { font-size: clamp(2.4rem, 5vw, 4.25rem); }
-h2 { font-size: clamp(1.8rem, 3.2vw, 2.8rem); }
+h1 { font-size: clamp(2.4rem, 4vw, 3.75rem); }
+h2 { font-size: clamp(1.6rem, 2.8vw, 2.4rem); }
 h3 { font-size: 1.25rem; }
 main { display: block; min-width: 0; }
 .container { width: min(var(--container), calc(100% - 48px)); margin-inline: auto; }

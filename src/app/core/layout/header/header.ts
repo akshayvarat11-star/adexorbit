@@ -21,6 +21,17 @@ export class Header {
   @ViewChild('menuButton') private menuButton?: ElementRef<HTMLButtonElement>;
   private fragmentResetPending = false;
   private fragmentWasReached = false;
+  private readonly homeNavigationSections = [
+    { id: 'hero', label: 'Home' },
+    { id: 'intro', label: 'Home' },
+    { id: 'platform', label: 'Platform' },
+    { id: 'how-it-works', label: 'Platform' },
+    { id: 'why', label: 'Platform' },
+    { id: 'audiences', label: 'Platform' },
+    { id: 'about', label: 'About' },
+    { id: 'cta', label: 'Contact Us' },
+    { id: 'contact', label: 'Contact Us' }
+  ];
   readonly mobileOpen = signal(false);
   readonly scrolled = signal(false);
   readonly activeLabel = signal('Home');
@@ -29,8 +40,8 @@ export class Header {
     { label: 'About', route: '/', fragment: 'about' },
     { label: 'Platform', route: '/', fragment: 'platform' },
     { label: 'Creative Engine', route: '/creative-engine' },
-    { label: "What's Next", route: '/future' },
-    { label: 'Contact', route: '/', fragment: 'contact' }
+    { label: "Services", route: '/future' },
+    { label: 'Contact Us', route: '/', fragment: 'contact' }
   ];
 
   constructor(private readonly router: Router) {
@@ -60,7 +71,7 @@ export class Header {
   private clearHomeSectionFragment(url: string): void {
     const [pathWithQuery, fragment] = url.split('#', 2);
     const path = pathWithQuery.split('?')[0] || '/';
-    if (path !== '/' || !['about', 'platform', 'contact'].includes(fragment ?? '')) return;
+    if (path !== '/' || !this.homeNavigationSections.some(section => section.id === fragment)) return;
     this.clearFragment(url);
   }
 
@@ -83,21 +94,38 @@ export class Header {
       return;
     }
     if (path === '/future') {
-      this.activeLabel.set("What's Next");
+      this.activeLabel.set('Services');
       return;
     }
-    const sectionLabels: Record<string, string> = {
-      about: 'About',
-      platform: 'Platform',
-      contact: 'Contact'
-    };
-    this.activeLabel.set(path === '/' ? sectionLabels[fragment] ?? 'Home' : '');
+    if (path === '/') {
+      this.activeLabel.set(this.homeNavigationSections.find(section => section.id === fragment)?.label ?? this.getActiveHomeSection());
+      return;
+    }
+    this.activeLabel.set('');
+  }
+
+  private getActiveHomeSection(): string {
+    const headerHeight = document.querySelector('.topbar')?.getBoundingClientRect().height ?? 80;
+    const activationLine = headerHeight + 32;
+    let activeSection = 'Home';
+
+    for (const section of this.homeNavigationSections) {
+      const element = document.getElementById(section.id);
+      if (element && element.getBoundingClientRect().top <= activationLine) activeSection = section.label;
+    }
+
+    return activeSection;
   }
 
   @HostListener('window:scroll')
   onScroll(): void {
     const scrollY = window.scrollY;
     this.scrolled.set(scrollY > 8);
+    const [pathWithQuery] = this.router.url.split('#', 2);
+    const path = pathWithQuery.split('?')[0] || '/';
+    if (path !== '/') return;
+
+    this.activeLabel.set(this.getActiveHomeSection());
     if (!this.router.url.includes('#') || this.fragmentResetPending) return;
     if (scrollY > 8) {
       this.fragmentWasReached = true;

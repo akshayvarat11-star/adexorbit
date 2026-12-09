@@ -18,7 +18,7 @@ import { SeoService } from '../../core/seo.service';
   `,
   styles: [`
     .not-found { max-width: 760px; margin: 5vh auto; padding: clamp(28px,6vw,60px); }
-    h1 { margin: 16px 0; font-size: clamp(2.2rem,5vw,3.8rem); }
+    h1 { margin: 16px 0; }
     p { margin-bottom: 24px; color: var(--text-1); }
   `],
   changeDetection: ChangeDetectionStrategy.OnPush

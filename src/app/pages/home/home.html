@@ -2,14 +2,14 @@
   <div class="container hero-grid">
     <div class="hero-copy">
       <span class="eyebrow">THE NEXT ORBIT OF DIGITAL ADVERTISING</span>
-      <h1>From Creative Ideas to Global Advertising.</h1>
+      <h1 aria-label="From Creative Ideas to Global Advertising.">
+        From Creative Ideas to Global <span class="hero-word" aria-hidden="true">{{ heroWord() }}</span>
+      </h1>
       <p>Your next big idea deserves more than a place on the drawing board. AdExOrbit is building a connected programmatic advertising ecosystem that brings advertising technology, creative workflows and campaign distribution closer together.</p>
-      <p>Connect with the right advertising infrastructure today—and explore the tools we're building to make tomorrow's campaigns simpler, smarter and more connected.</p>
       <div class="hero-actions">
         <a class="primary-btn" routerLink="/" fragment="contact">Talk to Our Team <span aria-hidden="true">→</span></a>
         <a class="secondary-btn" routerLink="/" fragment="platform">Explore Our Ecosystem</a>
       </div>
-      <p class="status-line"><span aria-hidden="true"></span>Our advertising exchange is active. Creative and campaign tools are in development.</p>
     </div>
     <div class="hero-art">
       <app-orbit-graphic />
@@ -42,18 +42,15 @@
     </div>
     <div class="card-grid three">
       <article class="glass platform-card">
-        <app-status-badge status="live" />
         <h3>In-house Ad Exchange</h3>
         <p>A central connection point for DSP and SSP partners. Our exchange is the active foundation of the AdExOrbit ecosystem, bringing demand and publisher-side supply into a connected advertising environment.</p>
       </article>
       <article class="glass platform-card">
-        <app-status-badge status="in-development" />
         <h3>Dynamic Creative Engine</h3>
         <p>We are developing a creative workflow that aims to help advertisers shape campaign assets for different digital placements. The planned experience includes selecting a destination such as mobile or web, choosing a format such as a banner, carousel or popup, and previewing how the creative is intended to appear.</p>
         <a class="text-link" routerLink="/creative-engine">Learn more <span aria-hidden="true">→</span></a>
       </article>
       <article class="glass platform-card">
-        <app-status-badge status="in-development" />
         <h3>Integrated Email Campaigns</h3>
         <p>We plan to extend the creative workflow into email campaigns, allowing users to prepare an email creative, preview the message and upload an opted-in contact list for campaign distribution. Delivery controls, consent and compliance will be central to this workflow.</p>
         <a class="text-link" routerLink="/future">See the roadmap <span aria-hidden="true">→</span></a>
@@ -83,7 +80,16 @@
     <h2 class="section-heading">One vision. Connected advertising capabilities.</h2>
     <div class="card-grid four">
       @for (item of reasons; track item.title) {
-        <article class="glass reason-card"><span class="card-mark" aria-hidden="true">○</span><h3>{{ item.title }}</h3><p>{{ item.text }}</p></article>
+        <article class="glass reason-card" tabindex="0">
+          <div class="reason-card-inner">
+            <div class="reason-face reason-front">
+              <h3>{{ item.title }}</h3>
+            </div>
+            <div class="reason-face reason-back">
+              <p>{{ item.text }}</p>
+            </div>
+          </div>
+        </article>
       }
     </div>
   </div>
@@ -108,14 +114,12 @@
     <div class="about-copy">
       <h2>Building a more connected advertising experience</h2>
       <p>AdExOrbit was founded around a simple belief: advertising technology should help ideas travel further, without making the journey unnecessarily complicated.</p>
-      <p>A business may have a strong product, a compelling offer or a new service to introduce. Turning that idea into an effective digital campaign can involve multiple platforms, creative formats, media partners and delivery workflows. We see an opportunity to bring more of that journey together.</p>
-      <p>Our starting point is programmatic advertising infrastructure. Through our in-house exchange, we connect DSP and SSP partners. From that foundation, we are developing creative and campaign tools intended to make it easier to prepare advertising experiences for different digital environments.</p>
-      <p>We are not positioning AdExOrbit as just another campaign-management agency. We are building an advertising technology ecosystem—one that can support the journey from campaign concept toward creative preparation and distribution.</p>
+      <p>We are not positioning AdExOrbit as just another campaign-management agency. We are building an advertising technology ecosystem—one that can support the journey from campaign concept toward creative preparation and distribution with results.</p>
     </div>
     <div class="card-grid three mission-grid">
       <article class="glass"><h3>Our mission</h3><p>To make digital advertising more connected by bringing programmatic infrastructure and practical campaign tools into one evolving ecosystem.</p></article>
       <article class="glass"><h3>Our vision</h3><p>To build an accessible, integrated advertising platform that helps businesses take their ideas to relevant audiences across an expanding range of digital channels.</p></article>
-      <article class="glass"><h3>The journey</h3><p>We are taking a focused, step-by-step approach: establish the exchange foundation, expand the creative workflow, introduce integrated email campaign capabilities and continue building toward AI-assisted, mobile-first creative tools.</p></article>
+      <article class="glass"><h3>The journey</h3><p>We are building a complete advertising ecosystem, starting with our in-house ad exchange and expanding into creative solutions, email marketing and AI-powered advertising tools.</p></article>
     </div>
     <p class="about-cta">Have an advertising objective or a partnership idea? Let's talk. <a class="text-link" routerLink="/" fragment="contact">Let's Talk <span aria-hidden="true">→</span></a></p>
   </div>

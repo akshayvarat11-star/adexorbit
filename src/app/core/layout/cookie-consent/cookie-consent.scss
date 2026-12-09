@@ -1,0 +1,106 @@
+:host {
+  position: fixed;
+  z-index: 1200;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: block;
+}
+
+.cookie-banner {
+  border-top: 1px solid var(--glass-border);
+  background: rgba(5, 6, 8, .94);
+  box-shadow: 0 -12px 36px rgba(0, 0, 0, .34);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+  animation: cookie-banner-in .35s ease-out both;
+}
+
+.cookie-banner__inner {
+  width: min(var(--container), calc(100% - 48px));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px 32px;
+  margin: 0 auto;
+  padding: 14px 0;
+}
+
+.cookie-banner__message p {
+  color: var(--text-1);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+
+.cookie-banner__error {
+  margin-top: 6px;
+  color: var(--text-0) !important;
+}
+
+.cookie-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.cookie-button {
+  min-height: 42px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-pill);
+  padding: 9px 16px;
+  font: inherit;
+  font-size: .86rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease;
+}
+
+.cookie-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.cookie-button--secondary {
+  background: rgba(255,255,255,.04);
+  color: var(--text-0);
+}
+
+.cookie-button--secondary:hover {
+  background: rgba(255,255,255,.12);
+}
+
+.cookie-button--primary {
+  border-color: #fff;
+  background: #fff;
+  color: #080808;
+}
+
+.cookie-button--primary:hover {
+  border-color: #ddd;
+  background: #ddd;
+}
+
+@keyframes cookie-banner-in {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@media (max-width: 640px) {
+  .cookie-banner__inner {
+    width: calc(100% - 32px);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 14px 0 16px;
+  }
+
+  .cookie-banner__actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cookie-banner { animation: none; }
+  .cookie-button { transition: none; }
+}

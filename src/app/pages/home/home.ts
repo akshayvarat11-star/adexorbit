@@ -5,14 +5,14 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { interval } from 'rxjs';
 import { ContactService, ContactSubmission } from '../../data/contact.service';
 import { SeoService } from '../../core/seo.service';
-import { OrbitGraphic } from '../../shared/components/orbit-graphic/orbit-graphic';
+import { HeroOrbitComponent } from '../../sections/hero-orbit/hero-orbit.component';
 import { JourneyFlowComponent } from '../../sections/journey-flow/journey-flow.component';
 import { RevealDirective } from '../../shared/directives/reveal.directive';
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [ReactiveFormsModule, RouterLink, OrbitGraphic, JourneyFlowComponent, RevealDirective],
+  imports: [ReactiveFormsModule, RouterLink, HeroOrbitComponent, JourneyFlowComponent, RevealDirective],
   templateUrl: './home.html',
   styleUrl: './home.scss',
   changeDetection: ChangeDetectionStrategy.OnPush

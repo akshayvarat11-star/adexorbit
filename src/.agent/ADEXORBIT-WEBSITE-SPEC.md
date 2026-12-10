@@ -209,7 +209,7 @@ src/
         status-badge/                     # "Live" | "In development" | "Roadmap"
         glass-card/
         section/                          # section wrapper with eyebrow, h2, intro
-        orbit-graphic/                    # decorative SVG
+        hero-orbit/                       # animated partner orbit system
         cta-band/
       directives/
         reveal.directive.ts               # scroll reveal
@@ -297,7 +297,7 @@ Every section has a stable `id` for anchors: `hero`, `intro`, `platform`, `how-i
 - Body: "Your next big idea deserves more than a place on the drawing board. AdExOrbit is building a connected programmatic advertising ecosystem that brings advertising technology, creative workflows and campaign distribution closer together."
 - Primary CTA: `Talk to Our Team` → `/#contact`
 - Secondary CTA: `Explore Our Ecosystem` → `/#platform`
-- Visual: `OrbitGraphic` (decorative SVG: concentric orbits, small orbiting nodes). Fixed labels place *Advertisers* and *DSP* on the right, *SSP* and *Publishers* on the left, and a softly glowing circular *Exchange* badge at the center.
+- Visual: `HeroOrbitComponent` with smooth concentric rings, a starfield, orbiting tethered partner labels with comet trails, and a central *Exchange* hub. Motion pauses for reduced-motion preferences.
 
 ### 7.2 Intro (`#intro`)
 
@@ -508,7 +508,7 @@ Item 1 or 2 should link to `/creative-engine` ("See the Creative Engine →").
 | `StatusBadge` | `status: 'live' \| 'in-development' \| 'roadmap'` | Pill with dot. Live = solid white dot; In development = pulsing outlined dot; Roadmap = dashed border. Text always visible (never colour-only). Labels: "Live", "In development", "Roadmap". |
 | `GlassCard` | `title`, content slot, optional `badge`, optional `link` | Uses `.glass`; hover raises 2px; whole-card link only if a single link exists. |
 | `SectionBlock` | `id`, `eyebrow?`, `heading`, `level` (h2 default) | Wraps container, spacing, reveal. |
-| `OrbitGraphic` | `variant: 'hero' \| 'divider'` | Inline SVG, `aria-hidden="true"`, CSS rotation, reduced-motion safe. |
+| `HeroOrbitComponent` | None | Accessible CSS orbit system with tethered moving partner labels, comet trails, and reduced-motion support. |
 | `CtaBand` | `heading`, `body`, `ctaLabel`, `ctaLink` | Large glass band with orbit lines behind. |
 | `AppButton` | `variant`, `href/routerLink`, `fragment?` | Renders `<a>` for links and `<button>` for actions. |
 | `RevealDirective` | none | Adds `.is-visible` on intersect; no-op under reduced motion or on the server. |

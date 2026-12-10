@@ -1,13 +1,12 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { SeoService } from '../../core/seo.service';
-import { StatusBadge } from '../../shared/components/status-badge/status-badge';
 import { RevealDirective } from '../../shared/directives/reveal.directive';
 
 @Component({
   selector: 'app-creative-engine',
   standalone: true,
-  imports: [RouterLink, StatusBadge, RevealDirective],
+  imports: [RouterLink, RevealDirective],
   templateUrl: './creative-engine.html',
   styleUrl: './creative-engine.scss',
   changeDetection: ChangeDetectionStrategy.OnPush
@@ -26,13 +25,6 @@ export class CreativeEngine {
     'Review the generated or arranged creative preview and refine the content.',
     'When integrations and publishing workflows are available, select an eligible publisher or placement and proceed through the campaign workflow.'
   ];
-  readonly audiences = [
-    'Brands that need to prepare campaign creative for multiple digital placements.',
-    'Marketing teams looking for a more structured creative preparation workflow.',
-    'Agencies managing creative variations across web and mobile environments.',
-    'Businesses that want their creative workflow to sit closer to their advertising distribution process.'
-  ];
-
   constructor() {
     this.seo.set({
       title: 'Creative Engine │ Dynamic Ad Creative Platform — AdExOrbit',

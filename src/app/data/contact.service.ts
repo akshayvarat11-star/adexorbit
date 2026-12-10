@@ -8,7 +8,6 @@ export interface ContactSubmission {
   email: string;
   company: string;
   role: string;
-  topic: string;
   message: string;
   consent: boolean;
   sourcePage: string;

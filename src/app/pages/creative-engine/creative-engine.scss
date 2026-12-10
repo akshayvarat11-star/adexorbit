@@ -27,7 +27,7 @@
 .phone-popup > span + span { width: 55%; }
 .concept-caption { margin: 12px 0 0; color: var(--text-2); font-size: .78rem; text-align: center; }
 .section-heading { max-width: 850px; margin: 12px 0 18px; }
-.section-lead { max-width: 72ch; margin-bottom: 30px; color: var(--text-1); }
+.section-lead { max-width: none; width: 100%; margin-bottom: 30px; color: var(--text-1); }
 .card-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
 .card { min-width: 0; padding: 25px; }
 .card-number { color: var(--text-2); font-size: .8rem; letter-spacing: .15em; }
@@ -43,9 +43,6 @@
 .distribution h2 { margin: 14px 0; }
 .distribution p { max-width: 68ch; color: var(--text-1); }
 .distribution .text-link { flex: 0 0 auto; }
-.audience-list { max-width: 880px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 28px 0 0; padding: 0; list-style: none; }
-.audience-list li { display: flex; align-items: flex-start; gap: 12px; border: 1px solid var(--line); border-radius: var(--r-sm); padding: 15px; color: var(--text-1); font-size: .92rem; }
-.audience-list li span { color: #fff; }
 .closing-panel { padding: clamp(26px,5vw,52px); }
 .closing-panel h2 { max-width: 800px; margin: 18px 0 12px; }
 .closing-panel p { max-width: 68ch; margin-bottom: 22px; color: var(--text-1); }
@@ -55,7 +52,7 @@
   .workflow-grid { gap: 16px; }
 }
 @media (max-width: 640px) {
-  .card-grid, .audience-list { grid-template-columns: 1fr; }
+  .card-grid { grid-template-columns: 1fr; }
   .concept-scene { min-height: 290px; padding: 28px 15px; }
   .browser { min-height: 205px; }
   .phone { transform: scale(.85); transform-origin: bottom right; }

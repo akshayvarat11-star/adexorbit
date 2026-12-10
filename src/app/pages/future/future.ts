@@ -23,7 +23,7 @@ export class Future {
     {
       title: 'Creative built for every screen',
       text: 'Our planned creative workflow aims to support assets for different screen sizes and digital environments. From mobile placements to website display areas, the goal is to make creative adaptation part of the workflow rather than a separate production task.',
-      link: true
+      link: false
     },
     {
       title: 'A mobile-first creative experience',

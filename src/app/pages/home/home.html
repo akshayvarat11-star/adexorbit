@@ -143,21 +143,22 @@
           <h3>Send an enquiry</h3>
           <div class="form-grid">
             <div class="field">
-              <label for="contact-name">Name <span>(required)</span></label>
+              <label for="contact-name">Name <span class="required-mark" aria-hidden="true">*</span></label>
               <input id="contact-name" formControlName="name" autocomplete="name" [attr.aria-invalid]="form.controls.name.touched && form.controls.name.invalid" [attr.aria-describedby]="form.controls.name.touched && form.controls.name.invalid ? 'name-error' : null">
               @if (form.controls.name.touched && form.controls.name.invalid) { <small id="name-error" class="field-error">Enter your name (at least 2 characters).</small> }
             </div>
             <div class="field">
-              <label for="contact-email">Work email <span>(required)</span></label>
+              <label for="contact-email">Work email <span class="required-mark" aria-hidden="true">*</span></label>
               <input id="contact-email" formControlName="email" type="email" autocomplete="email" [attr.aria-invalid]="form.controls.email.touched && form.controls.email.invalid" [attr.aria-describedby]="form.controls.email.touched && form.controls.email.invalid ? 'email-error' : null">
               @if (form.controls.email.touched && form.controls.email.invalid) { <small id="email-error" class="field-error">Enter a valid email address.</small> }
             </div>
             <div class="field">
-              <label for="contact-company">Company <span>(optional)</span></label>
-              <input id="contact-company" formControlName="company" autocomplete="organization" maxlength="120">
+              <label for="contact-company">Company <span class="required-mark" aria-hidden="true">*</span></label>
+              <input id="contact-company" formControlName="company" autocomplete="organization" maxlength="120" [attr.aria-invalid]="form.controls.company.touched && form.controls.company.invalid" [attr.aria-describedby]="form.controls.company.touched && form.controls.company.invalid ? 'company-error' : null">
+              @if (form.controls.company.touched && form.controls.company.invalid) { <small id="company-error" class="field-error">Enter your company name (at least 2 characters).</small> }
             </div>
             <div class="field">
-              <label for="contact-role">I am an <span>(required)</span></label>
+              <label for="contact-role">I am an <span class="required-mark" aria-hidden="true">*</span></label>
               <select id="contact-role" formControlName="role" [attr.aria-invalid]="form.controls.role.touched && form.controls.role.invalid" [attr.aria-describedby]="form.controls.role.touched && form.controls.role.invalid ? 'role-error' : null">
                 <option value="">Select one</option>
                 @for (role of roles; track role) { <option [value]="role">{{ role }}</option> }
@@ -165,11 +166,7 @@
               @if (form.controls.role.touched && form.controls.role.invalid) { <small id="role-error" class="field-error">Choose the option that best describes you.</small> }
             </div>
             <div class="field full">
-              <label for="contact-topic">What would you like to discuss? <span>(optional)</span></label>
-              <input id="contact-topic" formControlName="topic" maxlength="160">
-            </div>
-            <div class="field full">
-              <label for="contact-message">Message <span>(required)</span></label>
+              <label for="contact-message">Message <span class="required-mark" aria-hidden="true">*</span></label>
               <textarea id="contact-message" formControlName="message" rows="5" maxlength="2000" [attr.aria-invalid]="form.controls.message.touched && form.controls.message.invalid" [attr.aria-describedby]="form.controls.message.touched && form.controls.message.invalid ? 'message-error' : null"></textarea>
               @if (form.controls.message.touched && form.controls.message.invalid) { <small id="message-error" class="field-error">Enter a message between 10 and 2,000 characters.</small> }
             </div>
@@ -177,7 +174,7 @@
             <div class="field full consent-field">
               <label class="checkbox-label" for="contact-consent">
                 <input id="contact-consent" type="checkbox" formControlName="consent" [attr.aria-invalid]="form.controls.consent.touched && form.controls.consent.invalid" [attr.aria-describedby]="form.controls.consent.touched && form.controls.consent.invalid ? 'consent-error' : null">
-                <span>I agree to be contacted about my enquiry. <span>(required)</span></span>
+                <span>I agree to be contacted about my enquiry. <span class="required-mark" aria-hidden="true">*</span></span>
               </label>
               @if (form.controls.consent.touched && form.controls.consent.invalid) { <small id="consent-error" class="field-error">Consent is required to send your enquiry.</small> }
             </div>

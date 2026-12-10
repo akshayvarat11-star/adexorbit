@@ -3,16 +3,19 @@
     <div>
       <span class="eyebrow">THE CREATIVE LAYER OF ADVERTISING</span>
       <h1>One idea. Multiple creative possibilities.</h1>
-      <div class="status"><app-status-badge status="in-development" /></div>
-      <p>A campaign shouldn't be held back by the number of formats it needs. The AdExOrbit Creative Engine is being developed to help turn a campaign idea into creative experiences designed for different digital placements.</p>
-      <p>Choose where your message should appear, shape the format and preview the creative direction—all within a workflow designed to bring creative preparation closer to campaign distribution.</p>
-      <a class="primary-btn" routerLink="/" fragment="contact">Discuss Your Creative Workflow <span aria-hidden="true">→</span></a>
+      <p>A campaign shouldn't be held back by the number of formats it needs. The AdExOrbit Creative Engine is being
+        developed to help turn a campaign idea into creative experiences designed for different digital placements.</p>
+      <!-- <p>Choose where your message should appear, shape the format and preview the creative direction—all within a
+        workflow designed to bring creative preparation closer to campaign distribution.</p> -->
+      <a class="primary-btn" routerLink="/" fragment="contact">Discuss Your Creative Workflow <span
+          aria-hidden="true">→</span></a>
     </div>
     <div class="concept-wrap">
       <div class="concept-scene glass" aria-hidden="true">
         <div class="browser">
           <div class="browser-bar"><i></i><i></i><i></i><span>Creative preview</span></div>
-          <div class="banner"><span class="placeholder-line"></span><span class="placeholder-line short"></span><span class="placeholder-button"></span></div>
+          <div class="banner"><span class="placeholder-line"></span><span class="placeholder-line short"></span><span
+              class="placeholder-button"></span></div>
           <div class="carousel"><span></span><span></span><span></span></div>
         </div>
         <div class="phone">
@@ -21,7 +24,7 @@
           <div class="phone-popup"><span></span><span></span></div>
         </div>
       </div>
-      <p class="concept-caption">Illustrative concept. Not a live product screen.</p>
+      <!-- <p class="concept-caption">Illustrative concept. Not a live product screen.</p> -->
     </div>
   </div>
 </section>
@@ -30,10 +33,15 @@
   <div class="container">
     <span class="eyebrow">DESIGNED AROUND THE DESTINATION</span>
     <h2 class="section-heading">Create with the placement in mind.</h2>
-    <p class="section-lead">A creative that works on a desktop website may need a different layout on a mobile screen. Our planned workflow starts with the destination, helping users prepare creative variations around the environment where the advertisement is intended to appear.</p>
+    <p class="section-lead">A creative that works on a desktop website may need a different layout on a mobile screen.
+      Our planned workflow starts with the destination, helping users prepare creative variations around the environment
+      where the advertisement is intended to appear.</p>
     <div class="card-grid">
       @for (item of destinations; track item.title) {
-        <article class="glass card"><span class="card-number">0{{ $index + 1 }}</span><h3>{{ item.title }}</h3><p>{{ item.text }}</p></article>
+      <article class="glass card"><span class="card-number">0{{ $index + 1 }}</span>
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </article>
       }
     </div>
   </div>
@@ -41,10 +49,14 @@
 
 <section class="section" appReveal>
   <div class="container workflow-grid">
-    <div><span class="eyebrow">A PLANNED CREATIVE WORKFLOW</span><h2 class="section-heading">From campaign idea to a considered preview.</h2></div>
+    <div><span class="eyebrow">A PLANNED CREATIVE WORKFLOW</span>
+      <h2 class="section-heading">From campaign idea to a considered preview.</h2>
+    </div>
     <ol class="workflow glass">
       @for (step of workflow; track step; let i = $index) {
-        <li><span>{{ i + 1 }}</span><p>{{ step }}</p></li>
+      <li><span>{{ i + 1 }}</span>
+        <p>{{ step }}</p>
+      </li>
       }
     </ol>
   </div>
@@ -52,26 +64,22 @@
 
 <section class="section" appReveal>
   <div class="container distribution glass">
-    <div><span class="eyebrow">CONNECTED TO DISTRIBUTION</span><h2>Built to connect with distribution</h2><p>The long-term vision is to reduce the gap between creating an advertisement and preparing it for distribution. AdExOrbit is developing the Creative Engine as part of a wider ecosystem, with the in-house exchange providing the programmatic foundation.</p></div>
+    <div><span class="eyebrow">CONNECTED TO DISTRIBUTION</span>
+      <h2>Built to connect with distribution</h2>
+      <p>The long-term vision is to reduce the gap between creating an advertisement and preparing it for distribution.
+        AdExOrbit is developing the Creative Engine as part of a wider ecosystem, with the in-house exchange providing
+        the programmatic foundation.</p>
+    </div>
     <a class="text-link" routerLink="/future">See what's next <span aria-hidden="true">→</span></a>
-  </div>
-</section>
-
-<section class="section" appReveal>
-  <div class="container">
-    <span class="eyebrow">WHO IT IS FOR</span>
-    <h2 class="section-heading">Creative preparation for teams with ideas to move.</h2>
-    <ul class="audience-list">
-      @for (audience of audiences; track audience) { <li><span aria-hidden="true">○</span>{{ audience }}</li> }
-    </ul>
   </div>
 </section>
 
 <section class="section closing">
   <div class="container glass closing-panel">
-    <app-status-badge status="in-development" />
+    <!-- <app-status-badge status="in-development" /> -->
     <h2>Your idea is the starting point. Let's shape what comes next.</h2>
-    <p>The Creative Engine is in development. Contact our team to discuss your requirements, share feedback or explore future collaboration.</p>
+    <p>The Creative Engine is in development. Contact our team to discuss your requirements, share feedback or explore
+      future collaboration.</p>
     <a class="primary-btn" routerLink="/" fragment="contact">Talk to AdExOrbit <span aria-hidden="true">→</span></a>
   </div>
 </section>

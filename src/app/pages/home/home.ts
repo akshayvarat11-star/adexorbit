@@ -43,9 +43,8 @@ export class Home {
   readonly form = this.fb.group({
     name: ['', [Validators.required, Validators.minLength(2)]],
     email: ['', [Validators.required, Validators.email]],
-    company: ['', [Validators.maxLength(120)]],
+    company: ['', [Validators.required, Validators.minLength(2), Validators.maxLength(120)]],
     role: ['', [Validators.required]],
-    topic: ['', [Validators.maxLength(160)]],
     message: ['', [Validators.required, Validators.minLength(10), Validators.maxLength(2000)]],
     consent: [false, [Validators.requiredTrue]],
     website: ['']
@@ -133,7 +132,6 @@ export class Home {
       email: formValue.email.trim(),
       company: formValue.company.trim(),
       role: formValue.role,
-      topic: formValue.topic.trim(),
       message: formValue.message.trim(),
       consent: formValue.consent,
       sourcePage: window.location.pathname,
